@@ -15,6 +15,8 @@ html {
     scroll-behavior: smooth;
 }
 body {
+    min-width: 0;
+    overflow-x: clip;
     margin: 0;
     background: var(--color-cream);
 }
@@ -22,4 +24,47 @@ body {
     html {
         scroll-behavior: auto;
     }
+}
+
+/* A short press and spring-like release, independent of positional transforms.
+   No per-photo entrance animation: the collection remains immediately visible. */
+.nyota-gallery :where(button, a[href]) {
+    scale: none;
+    transition: scale 360ms cubic-bezier(.2, 1.65, .4, 1),
+        background-color 180ms ease, color 180ms ease, border-color 180ms ease,
+        box-shadow 180ms ease, gap 240ms ease;
+}
+.nyota-gallery :where(button:not(:disabled):not([aria-disabled="true"]), a[href]):active {
+    scale: .96;
+    transition-duration: 90ms, 180ms, 180ms, 180ms, 180ms, 240ms;
+}
+.nyota-gallery :where(button, a[href]):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+.nyota-gallery .nyota-scroll-fill {
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 240ms cubic-bezier(.22, 1.32, .36, 1);
+}
+.nyota-gallery .nyota-loading-dot {
+    display: inline-block;
+    width: .85em;
+    height: .85em;
+    border: 1px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: nyota-loading-spin .8s linear infinite;
+}
+@keyframes nyota-loading-spin {
+    to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .nyota-gallery :where(button, a[href]),
+    .nyota-gallery :where(button:not(:disabled):not([aria-disabled="true"]), a[href]):active {
+        scale: none;
+        transition: none;
+    }
+    .nyota-gallery .nyota-scroll-fill { transition: none; }
+    .nyota-gallery .nyota-loading-dot { animation: none; }
 }

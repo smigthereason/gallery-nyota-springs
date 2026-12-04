@@ -11,30 +11,47 @@ import {
   Play,
 } from "lucide-react";
 import { videos } from "@/data/videos";
+import { filmPreview } from "@/lib/delivery-media";
+import { filmPoster } from "@/lib/media-policy";
+import { useMediaViewport } from "@/lib/use-media-viewport";
 
 const PLAY_SECONDS = 30;
 
 export default function FilmsSection({
-  onOpen: _onOpen,
+  onOpen,
+  suspended = false,
 }: {
   onOpen?: (id: string) => void;
+  suspended?: boolean;
 }) {
   const [active, setActive] = useState(0);
   const [muted, setMuted] = useState(true);
   const [paused, setPaused] = useState(false);
   const [progress, setProgress] = useState(0);
   const [error, setError] = useState(false);
+  const [hasFrame, setHasFrame] = useState(false);
+  const [buffering, setBuffering] = useState(false);
+  const [slow, setSlow] = useState(false);
+  const [manual, setManual] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
+  const { near, visible, reducedMotion } = useMediaViewport(sectionRef);
 
   const videoRef = useRef<HTMLVideoElement>(null);
   const touchStart = useRef<number | null>(null);
 
   const current = videos[active];
+  const preview = filmPreview(current.src);
 
   const goTo = (index: number) => {
-    setActive((index + videos.length) % videos.length);
+    const target = (index + videos.length) % videos.length;
+    if (target === active) return;
+    setActive(target);
     setProgress(0);
     setError(false);
     setPaused(false);
+    setHasFrame(false);
+    setBuffering(false);
+    setSlow(false);
   };
 
   const next = () => goTo(active + 1);
@@ -42,21 +59,40 @@ export default function FilmsSection({
 
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || paused) return;
-
+    if (!video || !near) return;
+    if (!visible || suspended || paused || (reducedMotion && !manual)) {
+      video.pause();
+      return;
+    }
+    let cancelled = false;
+    video.muted = muted;
     video.play().catch(() => {
-      setPaused(true);
+      if (!cancelled && !video.error) setPaused(true);
     });
-  }, [active, paused]);
+    return () => { cancelled = true; };
+  }, [active, near, visible, suspended, paused, reducedMotion, manual, muted]);
+
+  useEffect(() => {
+    if (!near || !visible || suspended || (hasFrame && !buffering) || error || paused || (reducedMotion && !manual)) return;
+    const timer = window.setTimeout(() => setSlow(true), 10000);
+    return () => window.clearTimeout(timer);
+  }, [active, near, visible, suspended, hasFrame, buffering, error, paused, reducedMotion, manual]);
 
   const togglePause = () => {
     const video = videoRef.current;
     if (!video) return;
-
-    if (video.paused) {
-      video.play()
-        .then(() => setPaused(false))
-        .catch(() => setPaused(true));
+    if (video.paused || error) {
+      setManual(true);
+      setPaused(false);
+      setSlow(false);
+      if (error || video.error) {
+        setError(false);
+        setHasFrame(false);
+        setProgress(0);
+        video.load();
+      }
+      video.muted = muted;
+      video.play().catch(() => { if (videoRef.current === video) setPaused(true); });
     } else {
       video.pause();
       setPaused(true);
@@ -98,27 +134,34 @@ export default function FilmsSection({
   return (
     <section
       id="films"
+      ref={sectionRef}
       aria-label="Nyota Springs film collection"
-      className="relative isolate h-[100svh] min-h-[480px] overflow-hidden bg-[#14231c] text-white"
+      className="relative isolate h-[100svh] min-h-[520px] overflow-hidden sm:min-h-[480px] bg-[#14231c] text-white"
     >
-      {/* Active fullscreen video */}
+      {/* The approved representative photo stays visible during buffering/failure. */}
+      <div aria-hidden="true" className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url("${filmPoster(current.id)}")` }} />
+      {/* Prepare metadata after startup or near the viewport; only play on-screen. */}
       <video
         key={current.id}
         ref={videoRef}
-        src={current.src}
-        autoPlay
+        src={near ? preview : undefined}
+        poster={filmPoster(current.id)}
         muted={muted}
+        aria-label={current.title}
         playsInline
-        preload="auto"
+        preload={visible ? "auto" : "metadata"}
         disablePictureInPicture
         onTimeUpdate={updateProgress}
         onEnded={next}
-        onError={() => setError(true)}
-        className="absolute inset-0 h-full w-full object-cover"
+        onPlaying={() => { setHasFrame(true); setBuffering(false); setSlow(false); setError(false); }}
+        onWaiting={() => setBuffering(true)}
+        onError={() => { setError(true); setHasFrame(false); setBuffering(false); setSlow(false); setPaused(true); }}
+        className={`absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-500 ${hasFrame ? "opacity-100" : "opacity-0"}`}
       />
 
       {/* Subtle overlay: leave central watermark visible */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/25" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-black/30" />
 
       {/* Swipe support */}
       <div
@@ -143,24 +186,24 @@ export default function FilmsSection({
       />
 
       {/* Top heading */}
-      <div className="pointer-events-none absolute left-5 right-5 top-8 z-20 sm:left-10 sm:right-10 lg:left-20">
+      <div className="reveal-section pointer-events-none absolute left-4 right-4 top-6 z-20 sm:left-10 sm:top-8 sm:right-10 lg:left-20">
         <p className="mb-3 text-[10px] uppercase tracking-[0.3em] text-white/75 sm:text-xs">
           Movement & Memory
         </p>
-        <h2 className="font-display text-3xl font-normal leading-tight sm:text-5xl">
+        <h2 className="font-display text-[clamp(1.7rem,7vw,3rem)] font-normal leading-tight sm:text-5xl">
           Beyond <em>the frame.</em>
         </h2>
       </div>
 
       {/* Bottom content */}
-      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-20 px-5 pb-8 sm:px-10 sm:pb-10 lg:px-20 lg:pb-12">
-        <div className="mb-7 flex items-end justify-between gap-4">
-          <div className="max-w-[75%]">
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-20 px-4 pb-[max(20px,env(safe-area-inset-bottom))] sm:px-10 sm:pb-10 lg:px-20 lg:pb-12">
+        <div className="mb-5 flex flex-col items-start gap-4 min-[430px]:flex-row min-[430px]:items-end min-[430px]:justify-between sm:mb-7">
+          <div className="min-w-0 max-w-full min-[430px]:max-w-[75%]">
             <p className="mb-3 text-[10px] uppercase tracking-[0.25em] text-white/70">
               Nyota Springs · Maasai Mara
             </p>
 
-            <h3 className="font-display text-3xl font-normal leading-tight sm:text-5xl lg:text-6xl">
+            <h3 className="font-display text-[clamp(1.7rem,7vw,3rem)] font-normal leading-tight sm:text-5xl lg:text-6xl">
               {current.title}
             </h3>
 
@@ -170,17 +213,23 @@ export default function FilmsSection({
               {" · "}
               30-second preview
             </p>
+            {onOpen && (
+              <button type="button" onClick={() => onOpen(current.id)}
+                className="pointer-events-auto mt-3 text-xs underline underline-offset-4 text-white/90">
+                Watch full film
+              </button>
+            )}
           </div>
 
           {/* Video controls */}
-          <div className="pointer-events-auto flex items-center gap-2">
+          <div className="pointer-events-auto flex items-center gap-2 self-end min-[430px]:self-auto">
             <button
               type="button"
               onClick={togglePause}
-              aria-label={paused ? "Play video" : "Pause video"}
+              aria-label={error ? "Retry film" : paused || (reducedMotion && !manual) ? "Play video" : "Pause video"}
               className="grid h-10 w-10 place-items-center rounded-full border border-white/40 bg-black/25 backdrop-blur-md transition hover:bg-white/20 sm:h-12 sm:w-12"
             >
-              {paused ? <Play size={18} /> : <Pause size={18} />}
+              {paused || error || (reducedMotion && !manual) ? <Play size={18} /> : <Pause size={18} />}
             </button>
 
             <button
@@ -195,7 +244,7 @@ export default function FilmsSection({
         </div>
 
         {/* Previous / next */}
-        <div className="pointer-events-auto mb-7 flex items-center justify-between">
+        <div className="pointer-events-auto mb-5 flex items-center justify-between sm:mb-7">
           <button
             type="button"
             onClick={previous}
@@ -226,7 +275,7 @@ export default function FilmsSection({
               onClick={() => goTo(index)}
               aria-label={`Play ${film.title}`}
               aria-current={index === active ? "true" : undefined}
-              className="relative h-1 flex-1 overflow-hidden rounded-full bg-white/30"
+              className="relative h-2 min-w-0 flex-1 overflow-hidden rounded-full bg-white/30 sm:h-1"
             >
               <span
                 className="absolute inset-y-0 left-0 rounded-full bg-white transition-[width] duration-150"
@@ -243,11 +292,16 @@ export default function FilmsSection({
           ))}
         </div>
 
-        {error && (
+        {error ? (
           <p role="alert" className="mt-4 text-sm text-amber-200">
-            This film could not be loaded. Select the next film.
+            This film could not be loaded. Press Play to retry or select another film.
           </p>
-        )}
+        ) : (!hasFrame || buffering) && visible && !suspended && !paused && (!reducedMotion || manual) ? (
+          <p role="status" className="mt-4 flex items-center gap-2 text-xs text-white/85">
+            <span aria-hidden="true" className="nyota-loading-dot" />
+            {slow ? "The film is taking longer to load. You can select another film." : hasFrame ? "Buffering film…" : "Loading film…"}
+          </p>
+        ) : null}
       </div>
     </section>
   );

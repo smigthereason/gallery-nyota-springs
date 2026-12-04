@@ -49,6 +49,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://nyotasprings.com" />
+        <link rel="dns-prefetch" href="https://nyotasprings.com" />
+      </head>
       <body>{children}</body>
     </html>
   );
