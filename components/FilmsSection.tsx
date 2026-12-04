@@ -30,6 +30,7 @@ export default function FilmsSection({
   const [progress, setProgress] = useState(0);
   const [error, setError] = useState(false);
   const [hasFrame, setHasFrame] = useState(false);
+  const [buffering, setBuffering] = useState(false);
   const [slow, setSlow] = useState(false);
   const [manual, setManual] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
@@ -49,6 +50,7 @@ export default function FilmsSection({
     setError(false);
     setPaused(false);
     setHasFrame(false);
+    setBuffering(false);
     setSlow(false);
   };
 
@@ -71,10 +73,10 @@ export default function FilmsSection({
   }, [active, near, visible, suspended, paused, reducedMotion, manual, muted]);
 
   useEffect(() => {
-    if (!near || !visible || suspended || hasFrame || error || paused || (reducedMotion && !manual)) return;
+    if (!near || !visible || suspended || (hasFrame && !buffering) || error || paused || (reducedMotion && !manual)) return;
     const timer = window.setTimeout(() => setSlow(true), 10000);
     return () => window.clearTimeout(timer);
-  }, [active, near, visible, suspended, hasFrame, error, paused, reducedMotion, manual]);
+  }, [active, near, visible, suspended, hasFrame, buffering, error, paused, reducedMotion, manual]);
 
   const togglePause = () => {
     const video = videoRef.current;
@@ -152,8 +154,9 @@ export default function FilmsSection({
         disablePictureInPicture
         onTimeUpdate={updateProgress}
         onEnded={next}
-        onPlaying={() => { setHasFrame(true); setSlow(false); setError(false); }}
-        onError={() => { setError(true); setHasFrame(false); setSlow(false); setPaused(true); }}
+        onPlaying={() => { setHasFrame(true); setBuffering(false); setSlow(false); setError(false); }}
+        onWaiting={() => setBuffering(true)}
+        onError={() => { setError(true); setHasFrame(false); setBuffering(false); setSlow(false); setPaused(true); }}
         className={`absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-500 ${hasFrame ? "opacity-100" : "opacity-0"}`}
       />
 
@@ -183,7 +186,7 @@ export default function FilmsSection({
       />
 
       {/* Top heading */}
-      <div className="pointer-events-none absolute left-4 right-4 top-6 z-20 sm:left-10 sm:top-8 sm:right-10 lg:left-20">
+      <div className="reveal-section pointer-events-none absolute left-4 right-4 top-6 z-20 sm:left-10 sm:top-8 sm:right-10 lg:left-20">
         <p className="mb-3 text-[10px] uppercase tracking-[0.3em] text-white/75 sm:text-xs">
           Movement & Memory
         </p>
@@ -293,9 +296,10 @@ export default function FilmsSection({
           <p role="alert" className="mt-4 text-sm text-amber-200">
             This film could not be loaded. Press Play to retry or select another film.
           </p>
-        ) : !hasFrame && visible && !paused && (!reducedMotion || manual) ? (
-          <p role="status" className="mt-4 text-xs text-white/85">
-            {slow ? "The film is taking longer to load. You can select another film." : "Loading film…"}
+        ) : (!hasFrame || buffering) && visible && !suspended && !paused && (!reducedMotion || manual) ? (
+          <p role="status" className="mt-4 flex items-center gap-2 text-xs text-white/85">
+            <span aria-hidden="true" className="nyota-loading-dot" />
+            {slow ? "The film is taking longer to load. You can select another film." : hasFrame ? "Buffering film…" : "Loading film…"}
           </p>
         ) : null}
       </div>

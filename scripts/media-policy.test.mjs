@@ -29,3 +29,84 @@ test('every film has a local approved-photo poster', () => {
     assert.ok(existsSync(new URL(`../public/media-posters/${category}.webp`, import.meta.url)), category);
   }
 });
+
+const batchJs = ts.transpileModule(readFileSync(new URL('../lib/photo-batches.ts', import.meta.url), 'utf8'), {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2020 }
+}).outputText;
+const { PHOTO_BATCH_SIZE, photoBatches } = await import(`data:text/javascript;base64,${Buffer.from(batchJs).toString('base64')}`);
+
+test('expanding the collection preserves the initial masonry group and every photo index', () => {
+  const initial = photoBatches(photos.slice(0, PHOTO_BATCH_SIZE));
+  const expanded = photoBatches(photos);
+  assert.deepEqual(initial[0], expanded[0]);
+  assert.deepEqual(expanded.flat(), photos);
+  assert.equal(expanded.length, Math.ceil(photos.length / PHOTO_BATCH_SIZE));
+  for (const [batchIndex, batch] of expanded.entries()) {
+    assert.ok(batch.length <= PHOTO_BATCH_SIZE);
+    for (const [i, photo] of batch.entries()) {
+      assert.equal(photo, photos[batchIndex * PHOTO_BATCH_SIZE + i]);
+    }
+  }
+});
+
+test('collection batches support empty, small and partial category results', () => {
+  assert.deepEqual(photoBatches([]), []);
+  for (const count of [1, 47, 48, 49, 96, 97]) {
+    const categoryPhotos = photos.slice(0, count);
+    assert.deepEqual(photoBatches(categoryPhotos).flat(), categoryPhotos);
+    assert.equal(photoBatches(categoryPhotos).length, Math.ceil(count / PHOTO_BATCH_SIZE));
+  }
+});
+
+test('gallery expansion has no card-wide stagger and keeps a stable warmup input', () => {
+  const gallery = readFileSync(new URL('../components/Gallery.tsx', import.meta.url), 'utf8');
+  const collection = readFileSync(new URL('../components/CollectionSection.tsx', import.meta.url), 'utf8');
+  assert.doesNotMatch(gallery, /["']\.photo-card["']/);
+  assert.match(gallery, /<MediaWarmup photos=\{filtered\}/);
+  assert.match(collection, /View all photographs/);
+  assert.match(collection, /loading="lazy"/);
+  assert.doesNotMatch(collection, /fetchPriority="low"/);
+});
+
+const scrollJs = ts.transpileModule(readFileSync(new URL('../lib/scroll-progress.ts', import.meta.url), 'utf8'), {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2020 }
+}).outputText;
+const { pageScrollState } = await import(`data:text/javascript;base64,${Buffer.from(scrollJs).toString('base64')}`);
+
+test('scroll feedback clamps elastic overscroll and recognizes the bottom of a long page', () => {
+  assert.deepEqual(pageScrollState(-40, 2000, 1000), { progress: 0, atEnd: false });
+  assert.deepEqual(pageScrollState(500, 2000, 1000), { progress: 0.5, atEnd: false });
+  assert.deepEqual(pageScrollState(1005, 2000, 1000), { progress: 1, atEnd: true });
+  assert.equal(pageScrollState(998.5, 2000, 1000).atEnd, true);
+  assert.equal(pageScrollState(997, 2000, 1000).atEnd, false);
+  assert.deepEqual(pageScrollState(0, 800, 1000), { progress: 0, atEnd: false });
+});
+
+test('expansion, image and film feedback follow actual state without artificial waits', () => {
+  const read = name => readFileSync(new URL(`../${name}`, import.meta.url), 'utf8');
+  const gallery = read('components/Gallery.tsx');
+  const collection = read('components/CollectionSection.tsx');
+  const image = read('components/MediaImage.tsx');
+  assert.match(gallery, /startExpansion\(\(\) => setShowAll\(true\)\)/);
+  assert.match(collection, /aria-busy=\{expanding\}/);
+  assert.match(collection, /visible.length === filtered.length/);
+  assert.match(collection, /End of the collection/);
+  assert.doesNotMatch(collection, /setTimeout/);
+  assert.match(image, /showLoading && !loaded/);
+  assert.match(image, /onLoad=\{\(event\) => \{ setLoaded\(true\)/);
+  assert.match(image, /setLoaded\(false\)/);
+  for (const name of ['HeroMedia', 'FilmsSection']) {
+    const video = read(`components/${name}.tsx`);
+    assert.match(video, /onWaiting=\{\(\) => setBuffering\(true\)\}/);
+    assert.match(video, /onPlaying=.*setBuffering\(false\)/);
+  }
+});
+
+test('spring feedback honors reduced motion and does not animate every gallery photo', () => {
+  const css = readFileSync(new URL('../app/globals.css', import.meta.url), 'utf8');
+  const gallery = readFileSync(new URL('../components/Gallery.tsx', import.meta.url), 'utf8');
+  assert.match(css, /:active\s*\{\s*scale: \.96/);
+  assert.match(css, /prefers-reduced-motion: reduce[\s\S]*scale: none;\s*transition: none/);
+  assert.match(gallery, /prefers-reduced-motion: no-preference/);
+  assert.doesNotMatch(gallery, /["']\.photo-card["']/);
+});

@@ -61,6 +61,7 @@ export default function PhotoLightbox({
           sizes="100vw"
           quality={85}
           loading="eager"
+          showLoading
           fetchPriority="high"
           className="object-contain"
         />

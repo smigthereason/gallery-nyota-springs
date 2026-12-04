@@ -1,5 +1,5 @@
 
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ArrowUp } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -12,7 +12,7 @@ export default function SiteFooter() {
           The journey begins here
         </p>
 
-        <h2 className="font-display text-[clamp(2.3rem,10vw,4rem)] sm:text-[clamp(3rem,7vw,7rem)] font-normal leading-[1.05]">
+        <h2 className="reveal-section font-display text-[clamp(2.3rem,10vw,4rem)] sm:text-[clamp(3rem,7vw,7rem)] font-normal leading-[1.05]">
           Come for the views.
           <br />
           <em>Stay for the feeling.</em>
@@ -52,6 +52,12 @@ export default function SiteFooter() {
             © {new Date().getFullYear()} Nyota Springs
           </span>
         </div>
+      </div>
+      <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 bg-[#20352c] px-4 pb-[max(20px,env(safe-area-inset-bottom))] pt-2 text-center text-xs text-white/85">
+        <span>You have reached the end of the gallery.</span>
+        <a href="#story" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-4 py-2 hover:bg-white/10">
+          Back to top <ArrowUp size={14} />
+        </a>
       </div>
     </footer>
   );
