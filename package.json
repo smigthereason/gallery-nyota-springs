@@ -8,7 +8,9 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test:media": "node --test scripts/media-policy.test.mjs",
-    "check:media": "node scripts/check-media.mjs"
+    "check:media": "node scripts/check-media.mjs",
+    "prepare:media": "node scripts/prepare-delivery-media.mjs",
+    "check:delivery": "node scripts/prepare-delivery-media.mjs --verify"
   },
   "dependencies": {
     "next": "^15.5.0",

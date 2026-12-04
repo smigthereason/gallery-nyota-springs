@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { Play } from "lucide-react";
 import { DEFAULT_HERO_VIDEO, resolveHeroVideo, filmPoster } from "@/lib/media-policy";
+import { filmPreview } from "@/lib/delivery-media";
 import { useMediaViewport } from "@/lib/use-media-viewport";
 
 interface HeroMediaProps {
@@ -11,15 +12,15 @@ interface HeroMediaProps {
   cover?: string;
 }
 
-export default function HeroMedia({ src, cover }: HeroMediaProps) {
+export default function HeroMedia({ src }: HeroMediaProps) {
   const root = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
-  const initial = resolveHeroVideo(src ?? process.env.NEXT_PUBLIC_HERO_VIDEO_URL);
+  const original = resolveHeroVideo(src ?? process.env.NEXT_PUBLIC_HERO_VIDEO_URL);
+  const initial = filmPreview(original);
   const [source, setSource] = useState(initial);
   const [playing, setPlaying] = useState(false);
   const [manual, setManual] = useState(false);
   const [needsPlay, setNeedsPlay] = useState(false);
-  const [coverFailed, setCoverFailed] = useState(false);
   const { visible, reducedMotion } = useMediaViewport(root);
 
   useEffect(() => {
@@ -46,8 +47,9 @@ export default function HeroMedia({ src, cover }: HeroMediaProps) {
   // If the custom WordPress film was removed, try the existing default once.
   const handleError = () => {
     setPlaying(false);
-    if (source !== DEFAULT_HERO_VIDEO) {
-      setSource(DEFAULT_HERO_VIDEO);
+    const fallback = filmPreview(DEFAULT_HERO_VIDEO);
+    if (source !== fallback && source !== DEFAULT_HERO_VIDEO && original !== DEFAULT_HERO_VIDEO) {
+      setSource(fallback);
       setNeedsPlay(false);
     } else {
       setNeedsPlay(true);
@@ -69,11 +71,6 @@ export default function HeroMedia({ src, cover }: HeroMediaProps) {
       {/* Small local approved photo is available even if WordPress is unavailable. */}
       <Image src={filmPoster("main-area")} alt="" fill unoptimized priority sizes="100vw"
         className="object-cover object-center" />
-      {cover && !coverFailed && (
-        <Image src={cover} alt="" fill sizes="100vw" quality={75} loading="eager"
-          fetchPriority="low" onError={() => setCoverFailed(true)}
-          className="object-cover object-center" />
-      )}
       <video
         key={source}
         ref={videoRef}

@@ -11,15 +11,18 @@ import {
   Play,
 } from "lucide-react";
 import { videos } from "@/data/videos";
+import { filmPreview } from "@/lib/delivery-media";
 import { filmPoster } from "@/lib/media-policy";
 import { useMediaViewport } from "@/lib/use-media-viewport";
 
 const PLAY_SECONDS = 30;
 
 export default function FilmsSection({
-  onOpen: _onOpen,
+  onOpen,
+  suspended = false,
 }: {
   onOpen?: (id: string) => void;
+  suspended?: boolean;
 }) {
   const [active, setActive] = useState(0);
   const [muted, setMuted] = useState(true);
@@ -29,7 +32,6 @@ export default function FilmsSection({
   const [hasFrame, setHasFrame] = useState(false);
   const [slow, setSlow] = useState(false);
   const [manual, setManual] = useState(false);
-  const [prepared, setPrepared] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
   const { near, visible, reducedMotion } = useMediaViewport(sectionRef);
 
@@ -37,6 +39,7 @@ export default function FilmsSection({
   const touchStart = useRef<number | null>(null);
 
   const current = videos[active];
+  const preview = filmPreview(current.src);
 
   const goTo = (index: number) => {
     const target = (index + videos.length) % videos.length;
@@ -52,18 +55,10 @@ export default function FilmsSection({
   const next = () => goTo(active + 1);
   const previous = () => goTo(active - 1);
 
-  // Prepare the first film after the hero gets a head start, without playing it.
-  useEffect(() => {
-    const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
-    if (connection?.saveData || /^(slow-2g|2g|3g)$/.test(connection?.effectiveType || "")) return;
-    const timer = window.setTimeout(() => { if (!document.hidden) setPrepared(true); }, 6000);
-    return () => window.clearTimeout(timer);
-  }, []);
-
   useEffect(() => {
     const video = videoRef.current;
     if (!video || !near) return;
-    if (!visible || paused || (reducedMotion && !manual)) {
+    if (!visible || suspended || paused || (reducedMotion && !manual)) {
       video.pause();
       return;
     }
@@ -73,13 +68,13 @@ export default function FilmsSection({
       if (!cancelled && !video.error) setPaused(true);
     });
     return () => { cancelled = true; };
-  }, [active, near, visible, paused, reducedMotion, manual, muted]);
+  }, [active, near, visible, suspended, paused, reducedMotion, manual, muted]);
 
   useEffect(() => {
-    if (!near || !visible || hasFrame || error || paused || (reducedMotion && !manual)) return;
+    if (!near || !visible || suspended || hasFrame || error || paused || (reducedMotion && !manual)) return;
     const timer = window.setTimeout(() => setSlow(true), 10000);
     return () => window.clearTimeout(timer);
-  }, [active, near, visible, hasFrame, error, paused, reducedMotion, manual]);
+  }, [active, near, visible, suspended, hasFrame, error, paused, reducedMotion, manual]);
 
   const togglePause = () => {
     const video = videoRef.current;
@@ -148,7 +143,7 @@ export default function FilmsSection({
       <video
         key={current.id}
         ref={videoRef}
-        src={near || prepared ? current.src : undefined}
+        src={near ? preview : undefined}
         poster={filmPoster(current.id)}
         muted={muted}
         aria-label={current.title}
@@ -215,6 +210,12 @@ export default function FilmsSection({
               {" · "}
               30-second preview
             </p>
+            {onOpen && (
+              <button type="button" onClick={() => onOpen(current.id)}
+                className="pointer-events-auto mt-3 text-xs underline underline-offset-4 text-white/90">
+                Watch full film
+              </button>
+            )}
           </div>
 
           {/* Video controls */}

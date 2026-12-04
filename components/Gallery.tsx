@@ -111,7 +111,7 @@ export default function Gallery({ photos }: { photos: Photo[] }) {
       <HeroSection cover={cover} />
       <MediaWarmup photos={visible} />
       <CollectionSection selected={selected} filtered={filtered} visible={visible} showAll={showAll} onSelect={changeCategory} onShowAll={() => setShowAll(true)} onOpen={setActive} />
-      <FilmsSection onOpen={setVideo} />
+      <FilmsSection onOpen={setVideo} suspended={video !== null || active !== null} />
       <SiteFooter />
       <PhotoLightbox active={active} photos={filtered} onClose={() => setActive(null)} onChange={setActive} />
       <VideoLightbox video={video} onClose={() => setVideo(null)} />

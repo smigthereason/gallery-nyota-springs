@@ -1,5 +1,6 @@
 "use client";
 import { X } from "lucide-react";
+import { filmPoster } from "@/lib/media-policy";
 import { videos } from "@/data/videos";
 export default function VideoLightbox({
   video,
@@ -33,6 +34,7 @@ export default function VideoLightbox({
       <video
         key={item.id}
         src={item.src}
+        poster={filmPoster(item.id)}
         controls
         autoPlay
         playsInline

@@ -1,4 +1,5 @@
 "use client";
+import { gridPhoto } from "@/lib/delivery-media";
 import MediaImage from "@/components/MediaImage";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import type { Photo } from "@/lib/photos";
@@ -49,6 +50,10 @@ export default function PhotoLightbox({
         onClick={(e) => e.stopPropagation()}
         className="absolute inset-x-3 bottom-16 top-16 sm:inset-x-24 sm:top-24"
       >
+        {gridPhoto(photos[active].src) && (
+          <div aria-hidden="true" className="absolute inset-0 bg-contain bg-center bg-no-repeat"
+            style={{ backgroundImage: `url("${gridPhoto(photos[active].src)}")` }} />
+        )}
         <MediaImage
           src={photos[active].src}
           alt={photos[active].title}

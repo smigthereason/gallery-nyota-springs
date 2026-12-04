@@ -1,5 +1,6 @@
 "use client";
 import MediaImage from "@/components/MediaImage";
+import { gridPhoto } from "@/lib/delivery-media";
 import { GRID_SIZES, GRID_QUALITY } from "@/lib/media-policy";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { categories } from "@/lib/collections";
@@ -82,6 +83,7 @@ export default function CollectionSection({
               >
                 <MediaImage
                   src={photo.src}
+                  previewSrc={gridPhoto(photo.src)}
                   alt={`${photo.title}, ${photo.filename}`}
                   fill
                   sizes={GRID_SIZES}
