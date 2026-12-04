@@ -1,0 +1,3756 @@
+{
+  "photos": {
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2543.jpg": {
+      "path": "/media-delivery/photos-hd/ee9d9158d6cd0605f7574e44-aeb40ae5f1b4e07b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 846131,
+      "sha256": "aeb40ae5f1b4e07beade3f923c85b8cf4ae2c7b91f1991d255d2e37716d61140"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2549.jpg": {
+      "path": "/media-delivery/photos-hd/15f38da37dcd494b8dde5834-d72e4e9c7de81722.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 835401,
+      "sha256": "d72e4e9c7de8172240ce6470b9bdee7e71afa04be72ce08eeb88fc3a64fb40f1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2555.jpg": {
+      "path": "/media-delivery/photos-hd/759c896b5355eb1e3799c800-c8048e40896a6da9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 228729,
+      "sha256": "c8048e40896a6da9aa17e0a76ae4b6bcd2e1f7438c8af7059eb03ed92e65a65c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2556.jpg": {
+      "path": "/media-delivery/photos-hd/313bf4061a067f5785c7b5d1-89226496f5e84394.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 194829,
+      "sha256": "89226496f5e843944dbf8ff2aeb3aecbe353e0a07b87b9c22333ce8ab4b1ebfe"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2557.jpg": {
+      "path": "/media-delivery/photos-hd/2bc2dfd3ae04b8a263b48ff8-2aa0072a396fccb4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 170346,
+      "sha256": "2aa0072a396fccb449bbf08ae1788582e5298b2f1cac046f70502eea39b0ccfa"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2558.jpg": {
+      "path": "/media-delivery/photos-hd/5cb1fda187ba344c289ca0cf-e19274e4c84fc6e5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 263929,
+      "sha256": "e19274e4c84fc6e5fbd6225b721419edc56508120ccf7198ecf432d07d0f1c7e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2559.jpg": {
+      "path": "/media-delivery/photos-hd/71b91a5f5f5956dee6b4df64-93ee336e6cc0d625.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 249053,
+      "sha256": "93ee336e6cc0d625d6d47344820238c2b23bbcce85ed95ca3be341d650d04368"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2560-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c2e9ab785d65cf2b20b4e565-9877e7eacc21f1cc.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 461096,
+      "sha256": "9877e7eacc21f1cc2882a087199621c79d5ccf0c1e5c74acb6b34e7b1923e739"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2562-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3aa1020d1589c271a81eef62-c9b14a7c35940881.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 259011,
+      "sha256": "c9b14a7c35940881aac14ffaa248c8afe6baa0364a5cce3eb660cc31b1a2b850"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2564-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e6f4086c39ec80c435bc1f10-6089f5b8af5fcd73.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 234547,
+      "sha256": "6089f5b8af5fcd7366d44139752ebecce741721f9b9dd665af7720671f18f838"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2565-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/bedf16e9285327b87ceba418-9ca031ef84646b45.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 225463,
+      "sha256": "9ca031ef84646b4523ee0e1a22d6204517ec09325cdc36ac657b06ad0b94b489"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2566-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a30f7597586c8aa8563e80df-1967695ea23f05ec.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 422771,
+      "sha256": "1967695ea23f05ecb059ba7f1c0ead924f1646cf6118b1209e075180d3e84d65"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2567-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/808d3955387957af14df712b-73681b5c7cb56ff7.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 434034,
+      "sha256": "73681b5c7cb56ff7daa36b746a4dd3eb4804fd65467c3dba51afdf1e5a4b32b6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2568-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/8e83f646bc61c9ca9524088b-73e6e99226aa9876.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 262390,
+      "sha256": "73e6e99226aa98764b7418c1692e7cb193e7356c6733f13113fe0a5c630df89c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2570-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/fec575a5f7a52bf1e8e3a891-803bac581ca012cd.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 280634,
+      "sha256": "803bac581ca012cdc41755a60e2d67250b8f0085a281ba2421f77d0db3971b6b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2573-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/60fc4f07c9bc479060ff41b4-20d11c8e657a5bee.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 644261,
+      "sha256": "20d11c8e657a5bee811c0248bc3f6ccbcf4282a10520261664a1c09e4f6a9a9f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2574-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/1bb7e8c04463b6f7f51ce234-33b092462afffc07.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 615760,
+      "sha256": "33b092462afffc075e38ac1b69f31120ade86f5a0e2315cfa401d5d45bae8f74"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2575-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/7a5f983532e9efff8afa1c1c-6c9219bd5c225426.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 586777,
+      "sha256": "6c9219bd5c225426e16ea64c0c88a16ab393df26f4298a455a3d76541f2b6146"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2578-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/7ccaac0890282e439a059031-be13f559816ed0d8.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 594893,
+      "sha256": "be13f559816ed0d8ec98f28a3ec59952f6f2ca0f6d345587f33c1a069acef00b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2582-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6d77c447b9b1f78de36e67f1-9e348d965b810d10.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 310291,
+      "sha256": "9e348d965b810d10096ad7e2c6549e5b668fe34ebb9635499736aca68fde4c0e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2583-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/d3ee3dc8784a3d91c4ab30db-27dc6cf1694cd8c7.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 306477,
+      "sha256": "27dc6cf1694cd8c729f567fb7298c8fa333755ac2aad93011a2683d97dec02f8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2585.jpg": {
+      "path": "/media-delivery/photos-hd/0b84c1c847508bdaadb2e207-c7cf7362e895d593.jpg",
+      "width": 1920,
+      "height": 1830,
+      "bytes": 288435,
+      "sha256": "c7cf7362e895d593111fb21a4a4abf13d124cb47d12422b65b01e0d699c4b9f6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2586.jpg": {
+      "path": "/media-delivery/photos-hd/c876aa6920d35ba1a03b27b6-2dfaf4f3ec8a84fb.jpg",
+      "width": 1920,
+      "height": 1940,
+      "bytes": 301280,
+      "sha256": "2dfaf4f3ec8a84fb45c84ec0711f5006a9f3cbebd972886f5ac9f71922c47af1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2587-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9b243e1e624d824a358dd9c3-46df2e6c1ffe58b1.jpg",
+      "width": 1834,
+      "height": 2560,
+      "bytes": 423886,
+      "sha256": "46df2e6c1ffe58b13eaaffc5e5badeb8b66b7ac6e68898f1284ce9ef4dc7985b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2588.jpg": {
+      "path": "/media-delivery/photos-hd/4a69d34aa1cb86bbb6818a19-f80ebe62097730dd.jpg",
+      "width": 1920,
+      "height": 2350,
+      "bytes": 444051,
+      "sha256": "f80ebe62097730dd66517afa2ea0a8f4d367e4a406367cc5a3bee0551f460aa1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2591.jpg": {
+      "path": "/media-delivery/photos-hd/80d73530e8cd3f454eceac1f-7553c542964b6570.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 577606,
+      "sha256": "7553c542964b65702c075a9516ffe54b181607c4309aac15d4c60b355ae55b90"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-8/IMG_2592.jpg": {
+      "path": "/media-delivery/photos-hd/cd206249e4bee33b3d7813fc-960c2fc356d95971.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 451661,
+      "sha256": "960c2fc356d95971276e04681b615b53c29b05b5fda5a945bdd2eac687d30408"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2934.jpg": {
+      "path": "/media-delivery/photos-hd/1d8a072ac00ea72e8db281af-d388b1435a24f158.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 458231,
+      "sha256": "d388b1435a24f158b798a38484574a303f1bf15716c2e08888a4c6c8ea3d09fb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2943-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/af89df39533ee6092f160f28-5f740455a4037683.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 458878,
+      "sha256": "5f740455a40376832e9c899a1f89e6d01158c1fd33a2d21c5a79b72e71432202"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2946-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/3430f8faf77a6c8f75322d4a-91a878142ac5c425.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 366073,
+      "sha256": "91a878142ac5c425cff2c01834c742c2865823770392aad427c7e496159d188a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2952-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/43ef1f6dd94677f1efe246d3-705bc3d8bd07708f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 390241,
+      "sha256": "705bc3d8bd07708feb8b6b8747c8fdbeaa7c4084b66045c9f9893f7e86b4ce20"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2955-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/b2c6ad60cdc7181fe639a925-103dc9fc199cb19a.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 368368,
+      "sha256": "103dc9fc199cb19a34cccc14da82821d55d81607f6300637bac50fad03e2b2cf"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2958-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/8d0975c834063feb42f85d84-4b628640b5cc31b3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 358280,
+      "sha256": "4b628640b5cc31b34e862fbc8976c0d8fe8355f6512ec403e4db5415a65d4820"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2970.jpg": {
+      "path": "/media-delivery/photos-hd/3f7b8eca2bf73cdce18eb939-586df8ffaf3824d8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 406901,
+      "sha256": "586df8ffaf3824d830250bc583643875acb294e703aaca8b7f434cdf9e898d38"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2976-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/ab62d436f12d75f7e83224f4-5fe7076375adb180.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 337673,
+      "sha256": "5fe7076375adb180f01a47f1f988856fb31a5b52227b572064a2d1c218c7507d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2979-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/2d473967b3016d0953893854-cdc16261de971fde.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 389927,
+      "sha256": "cdc16261de971fde66dd84424fc2568eac26195c2dc3c57b43d21855e879162e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2982-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/5b2e501b99c7b4c58873e786-9325576f83f92448.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 380372,
+      "sha256": "9325576f83f9244839ce17c2986bb9a6c6a8b40b641574c8e4b54cf43a731f8b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2988-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/2a11f25800aa4f3a8e912e21-6665c0bfc845d13c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 449499,
+      "sha256": "6665c0bfc845d13c9e617ecab654973475007c6d75d8d238d1108d7ba5b2f648"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2994-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/56dbcacfd3a796af0cf65cd9-76fd0ca7b64ebfa6.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 389691,
+      "sha256": "76fd0ca7b64ebfa69f44c0e4ab208bc0985c6ff4c08edab1deabe3c7c5467c3b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3003-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/96afd128a53678f336e497c1-07fd25f0e21317be.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 468587,
+      "sha256": "07fd25f0e21317beb4f77fc4aaa39e74390e7cf68236000dfb09f4c0efa1f3e3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3009-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/0c92358ba338544ad9ccd57f-38020b60eb6238a3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 431107,
+      "sha256": "38020b60eb6238a343eaf5dca528aa61fe666395e8aa59d84542eba3549796d4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3015-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/a4e09dc3cc7a1f9a4730c2e0-9e53d2c3042905bb.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 482688,
+      "sha256": "9e53d2c3042905bb425a20ac52cb9cd9a2911c6b5d8427d9f80ee779140a5292"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3018-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/a40d43a8053ba9616cef9e49-d2419469b96a5ea3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 534584,
+      "sha256": "d2419469b96a5ea383bded09401c89b8658ec87e603c0fde981776f84dae414d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3024-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/7be0a75cf44a5872a63daa83-51c475b82216725b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 496627,
+      "sha256": "51c475b82216725bccdd04a1963f9d500988bdf384c53528f1f94f4dbd748d77"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3028-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/735993f01342fd2c05efce2a-6a4c7fc56c99d8bb.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 454770,
+      "sha256": "6a4c7fc56c99d8bbeb59b613be6b07341d5041cbcf9524112bad9d5ed31bcfa7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3032-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/d705015fc6988f2a3053519f-b7e956060017ca93.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 353732,
+      "sha256": "b7e956060017ca939f6c27548501d6e2d506d8dd1f7ef5817402bff5fb611bea"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3033-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/058cb37fcf681277e1cca4ad-b84b957f40a21878.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 426216,
+      "sha256": "b84b957f40a218789854697cd11696dc41d0f8ba385a19b9538b93b8f8aaf3de"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3035.jpg": {
+      "path": "/media-delivery/photos-hd/2eeaa59d1a09b1b13b46a712-6c27e539d5aefe7b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 335109,
+      "sha256": "6c27e539d5aefe7bf3c0ee2a1a17791c68c42de63e1619194e7ee285a085779b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3037-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/fb00d0c9a947a9fb1a18f9b6-569f4f896b0d38cd.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 674055,
+      "sha256": "569f4f896b0d38cd5feed5182c7c52d6de9fefb588e8a84512a3c1cdb8eeeebd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3039.jpg": {
+      "path": "/media-delivery/photos-hd/625628b69e92439acc1301ed-3d31527a4eef0043.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 331255,
+      "sha256": "3d31527a4eef0043975480ab8c5ae1f527a573380534c42013e96e7b14804b74"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3041-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/78e158f72a1f593bd4245aaa-5206eb64fe32fa19.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 613938,
+      "sha256": "5206eb64fe32fa1937c27c8e50416476516ffe932506070a1583022d38288b46"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3043-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/aaab8ebe3a1101d079147fc9-94f541a6bb82205f.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 447033,
+      "sha256": "94f541a6bb82205f9e729e3b3c0b03d4cd6341efafdab9259948daeee582f6ff"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3046-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/29c0f83df4658372755da63f-f8937cbd9ce0ec7b.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 415386,
+      "sha256": "f8937cbd9ce0ec7b83eb995776d5c60a0edcbfd69eb0eb2f1c9b5d316c274681"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3047-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/b1217127683beed257bc782d-76622a8c1108f589.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 415704,
+      "sha256": "76622a8c1108f589a1162fc8146e8e8548e6e263889e2cd723251a6310a1a184"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3048-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a6d7d2371dcecf28921e39e1-bde9bea716d9ced0.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 445253,
+      "sha256": "bde9bea716d9ced0bc22b05934029e06ef2764506aa3dbd3f661a5337d8b6ce5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3050-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/2dedc53d046b6ff1dfc7bc1c-fc19c19c4d0da638.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 645100,
+      "sha256": "fc19c19c4d0da638507f036ebd1527b247036e9a3920e9cef743c8c6120710fb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3051.jpg": {
+      "path": "/media-delivery/photos-hd/8c37ec8dac1e6f93610b4f54-6a8626d3a06038f4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 457310,
+      "sha256": "6a8626d3a06038f4eeec63948c8074429cc6b74686e6d6b8eae19d346f778dcf"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3053.jpg": {
+      "path": "/media-delivery/photos-hd/63bfb947e7383dfb173c7b3f-edf136b4a1ff3d39.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 376718,
+      "sha256": "edf136b4a1ff3d39b29a234d31783c4889e02773a6090c72711c8da16959d400"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3057-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/29da315a9c4f4f4b76fdc4cd-6b5ba1fb8a21fdae.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 519193,
+      "sha256": "6b5ba1fb8a21fdaee94ed0ec068c4d2ed446ca0689d0b3d42e5a9308c3973489"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3058-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/01bbd92559b56aadc490f5c7-88ad742e3429ccde.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 509537,
+      "sha256": "88ad742e3429ccdea1093604e322f940923a241021bed80f28f7b90c7a34a991"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3059-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/37a5c20a90c2e29604641f3f-437e119639ba950f.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 546983,
+      "sha256": "437e119639ba950f2c6992e1c0076a7c9b9b2487e6c5b05e9e4793d2bf176758"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3061-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e457f31390f411b92b8bee78-735ac74f7f85f0f3.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 413003,
+      "sha256": "735ac74f7f85f0f3830effa445ec9e27fcb00cef068dedd580a50df48be11f16"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3064-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9cf09b94ba4dcb7cbeb15277-fb61e2ef9b867824.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 431768,
+      "sha256": "fb61e2ef9b8678247e4f98c8e72d1d74a0b97c77f3cfe083291f02ec47658b29"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3065-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/7b0585230fac9819dddcabd0-944df88d12d88787.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 576536,
+      "sha256": "944df88d12d88787f49914d5348ab5226569cfe8ebf492e125b4a1612fa7a4df"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3066-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/601b296b121477d6e35d11fc-ea7c678af9aaeeb9.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 419791,
+      "sha256": "ea7c678af9aaeeb9aac62d3e652d6902a32b73dbd15bae1dc071191b4021733e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3068-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/fba00b117637a63ae18676c8-9fe894ddd9e8dd56.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 512527,
+      "sha256": "9fe894ddd9e8dd56be6a6a16abcd9eae166571f213d7c5ce3c908291bedb5914"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3070-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ad3b7da7d6ad48f948a8ca4b-c3b5d48fa90e8b87.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 352465,
+      "sha256": "c3b5d48fa90e8b87ed8ae7e915c3db11cd8b6014f5a6bbea25b99cff66a09484"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3071.jpg": {
+      "path": "/media-delivery/photos-hd/189b21c6ed95eeb8a1de7fd5-abd5bd53e8a716c3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 315300,
+      "sha256": "abd5bd53e8a716c3fe118a5070cb9ff29e7b6e61f0a2fe8715b5f7dd1f077384"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3073-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/2aca4d96738b35b1d8b432ec-27af25abc3c03a65.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 650181,
+      "sha256": "27af25abc3c03a659544e21b1a3d61bae53fd66d577d9ab95e88bfec4f464b72"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3074-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6d42a927d4acdec8d33cea6b-5a94d9de5afcf32d.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 579205,
+      "sha256": "5a94d9de5afcf32d2c56a7812495892703bd58754ce9c0494e51c30e53d7ab45"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3075-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9efab5259d572c8d7c93f027-48015370c6b015ac.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 639320,
+      "sha256": "48015370c6b015ac54de01e3cf0ba457557cec410de3834b3cf0df5216ecb6f5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3076-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/63c4f3eedd2715881970a1e6-a5ebf1d5c24f1a4e.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 651393,
+      "sha256": "a5ebf1d5c24f1a4e97b1a2e8cad88d376c04cb0a441ba176ba775310c9fdba87"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3077-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/57d31bcc33e6bf592580dab2-09e44a51b3ef5754.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 484613,
+      "sha256": "09e44a51b3ef57544879f44a0fe381148d0c4d5dc8cf6c0d82bdfcd1e90e894b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3078-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/1bbc586e3b16bfb2875915aa-ba3478d2dd16777f.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 477575,
+      "sha256": "ba3478d2dd16777f4c34f233c442291d5878f7372574ae8572ee6e6877fd7ad3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3079-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/68e483798e4f5c47a853f506-437288e1a7e43735.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 439105,
+      "sha256": "437288e1a7e43735a7f286a9d644c236fa19b899cff7a4ee2d736a75b9243690"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3081-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/54c777134b67d1ffdedf8986-900dc75cf812f3f8.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 646999,
+      "sha256": "900dc75cf812f3f855f5137bc9cfc1a1a5c84d8151ae84fadf36ced539f1edbd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3082-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/432cd555ee46af36ce771155-c3031329ffef1e0b.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 624914,
+      "sha256": "c3031329ffef1e0b2c4117e6cf8f3d894cb1eab5be13a1ca06664d068dfdce2c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3106.jpg": {
+      "path": "/media-delivery/photos-hd/84084277e5607d6022772d13-676177b9698d2a51.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 747231,
+      "sha256": "676177b9698d2a5141a54ad366adfed67dc873878ddc779716be2990cfc56541"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3112.jpg": {
+      "path": "/media-delivery/photos-hd/74f7bfbf97671cb5a6f3bfb9-f6152467071fa008.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 682793,
+      "sha256": "f6152467071fa008d8375c04567dd8d16aa56bcad1a8dc3ad188ed41bcbab3f7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3115.jpg": {
+      "path": "/media-delivery/photos-hd/3b372108c690b9a84373e754-c75f04ee333aa93b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 820020,
+      "sha256": "c75f04ee333aa93b2b91bb55ab4a542a6893a666ac9d8b21b916b12b59bf8205"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3118.jpg": {
+      "path": "/media-delivery/photos-hd/25c1c1ece28fa7f13e911d5f-afebb5426656e6a9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 819834,
+      "sha256": "afebb5426656e6a97c4cf9f596e4fc0e623bc135d9fad60c4ebced3b464873f3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3121.jpg": {
+      "path": "/media-delivery/photos-hd/e25ca731cc00caede7d5b680-15a83644e3731418.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 822422,
+      "sha256": "15a83644e3731418ac71e5d2dd0e74503491ae6d8f28e9a2ed7aeb02ad3cb86b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3124.jpg": {
+      "path": "/media-delivery/photos-hd/71c8e36b7c4ccfeb6d22d879-80b001f3eaade9ef.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 713173,
+      "sha256": "80b001f3eaade9efe491e419181a88014e987bfbf27d8fcd4d2af82c4d606bb0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3248-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/872c355408420bffe8a5929f-8eba5e6d4ac478a0.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 801542,
+      "sha256": "8eba5e6d4ac478a0a4a5421048e399f0dbf0e367416894d391942a7c9411d8b7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3263.jpg": {
+      "path": "/media-delivery/photos-hd/ca0fba9865984a10648855a7-75d1b262dd2e40e5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 842197,
+      "sha256": "75d1b262dd2e40e57f4bfb34a0097735c98a78e0a8443fd22e1161d2ca382eaa"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3266.jpg": {
+      "path": "/media-delivery/photos-hd/af1d0382f29486d322c6eb8d-169d88e27cbce046.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 755624,
+      "sha256": "169d88e27cbce046ce9c83ee2ce566889b58ba69a94cab367cea74960cd488f2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3272.jpg": {
+      "path": "/media-delivery/photos-hd/abcda5ac65bcdbb1996e2b4f-2c0c59beeaefb433.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 658584,
+      "sha256": "2c0c59beeaefb433dc2b847b17287a14bae5029e122b7267090cb566a2cbbe3a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3278-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/1813682e0eb339d6abf92b80-92aceb02539752e5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 749388,
+      "sha256": "92aceb02539752e51279866d459a3b07445fef900037c4b17cd2b1812ebd99b1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3281-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/68e3ec16634fa7dc1db93464-964baaaf140a0a0d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 871202,
+      "sha256": "964baaaf140a0a0daf9608d002338f93973dea44d6ea7dc79e4ef98cea4f456f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3323-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/d36e37c9d7eb8fe45180a3a5-a6b2e5c32e8f2929.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 564289,
+      "sha256": "a6b2e5c32e8f2929688891057d1025019d4b020ad20f250e4aeb70839bf1e113"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3326-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/a3a389e783a76ad17efe0a90-fce65350f16f40e1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 533477,
+      "sha256": "fce65350f16f40e1a0a0faad025170aaa774770d2253542356a15e140ee5b64e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3329-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/673dd61ca408799e48c502bb-a8c5be38b4bf2975.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 599487,
+      "sha256": "a8c5be38b4bf29754574b58f4377d7464fc5bcb00a394ca6e7a298721ed64013"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4131.jpg": {
+      "path": "/media-delivery/photos-hd/30ed07616f103ad1e2eefee9-2db27d7e4520d943.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 882464,
+      "sha256": "2db27d7e4520d94376c38eea13ab26cab732e663f86bee51902fa0c9ba0bb8e3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4134.jpg": {
+      "path": "/media-delivery/photos-hd/71a85ee3a2c21aa6c0373e74-dbbe1d8003753599.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 914712,
+      "sha256": "dbbe1d8003753599bb1381c0498f5eef35c20aa2a8dd387cfc6e2b60380f2382"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4137.jpg": {
+      "path": "/media-delivery/photos-hd/065bbc68de8546da3765914b-63c158c73d5c35f6.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 838794,
+      "sha256": "63c158c73d5c35f6a60fbb63afb538bcf92f2d919d24ea84330a802e370f19f8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4142-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/c980266dcc2b6e0f88b3998b-02604a8efa9314a0.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 320545,
+      "sha256": "02604a8efa9314a0229d3f78864bd2c433ca23c81bab40d7fc01297374385a36"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4145-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/48e0e71180d1e848884042fb-82f4e4c7bf48873e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 290477,
+      "sha256": "82f4e4c7bf48873e662c63a75b0e6a791617a63b95351cb210c32c393e6e1f2d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4151-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/22421636dcae2019139eb99c-fcaf4a8f1ed49387.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 291609,
+      "sha256": "fcaf4a8f1ed4938787c0a8f386a8578e6b39e9f60a6d14b837e152c47e18b84c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4172.jpg": {
+      "path": "/media-delivery/photos-hd/15afdf1a78e79f941d5f46ab-0d56853529735ebd.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 289743,
+      "sha256": "0d56853529735ebdc1bd606d0f6d54808876d4355ce5eed53fee711e9b380bfc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4178.jpg": {
+      "path": "/media-delivery/photos-hd/2758552ec1edc093906ad0db-00139e1ac3522071.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 312117,
+      "sha256": "00139e1ac352207166ecd4fe23632964dddaff17fa844a20bcb7f6b033ab1857"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4181-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/5f0b105e4dec2434f80fb4c2-3387f02279722599.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 344459,
+      "sha256": "3387f0227972259909de908a7a04236407a64efaabb332f5832f3855eb7fb9c1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4193.jpg": {
+      "path": "/media-delivery/photos-hd/d80d1937f5e6d3d2355e62a4-6843f2164fec9a20.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 511367,
+      "sha256": "6843f2164fec9a20aa15d720ddd9554b9137309c337adbf657a470d2e0e5b350"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4196-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/1929aac9f812318f03eb60ed-c41b05ca27c8adac.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 339080,
+      "sha256": "c41b05ca27c8adacd693d20976592be66283c5625a1ef6f055c19cf7c909ee1a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4199.jpg": {
+      "path": "/media-delivery/photos-hd/0d6357658db5c7a529002297-d37fd2cad4864732.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 386989,
+      "sha256": "d37fd2cad486473292b9467b4278adb1bf943b047c539e50c100a0b6612a3625"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4202-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/f08d8c7edddf6e3715368f44-bd5f3f29a1b176a8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 262935,
+      "sha256": "bd5f3f29a1b176a8ca521d2ccb37a0aab53cee221a0f9e172488fc7fc0606c5a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4205.jpg": {
+      "path": "/media-delivery/photos-hd/e533288bff9ef05e757079b7-d48d402e518379ff.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 311291,
+      "sha256": "d48d402e518379ffe3dcc40b2c8049a838bbf0fb92df1f4f7f1bbae5a809bbdc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4214.jpg": {
+      "path": "/media-delivery/photos-hd/466bced4d48db04097c557ff-60940068d7ed730e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 312193,
+      "sha256": "60940068d7ed730e6fc56e8c92535575561ebf7138865be7cf04e938ffa40861"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4217.jpg": {
+      "path": "/media-delivery/photos-hd/aa6d5af655e060f45d9c411f-ddce7a3bd472f4a1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 347090,
+      "sha256": "ddce7a3bd472f4a19a1827165e88b1d1d3376cdd51f7927e61030ac3e55f2cde"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4220.jpg": {
+      "path": "/media-delivery/photos-hd/9d3cd14a481fd4e681153b18-05e7c4f2d873b985.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 334890,
+      "sha256": "05e7c4f2d873b98510861031b14a9387a9b82ab9372b08e59ed062fac146b5eb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4232.jpg": {
+      "path": "/media-delivery/photos-hd/0615435ed3ae5eb3178341e0-57252b1838b52c78.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 354509,
+      "sha256": "57252b1838b52c787963c27631df9465855a81384c8d639ccec3a939ab356320"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4244.jpg": {
+      "path": "/media-delivery/photos-hd/4d88350dfe5b90e6fed3396d-e5fe6fe701ba6674.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 525534,
+      "sha256": "e5fe6fe701ba6674a1b8b372e4472ce4f1dc4bb92b465b0fa745edc7dee0a571"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4247.jpg": {
+      "path": "/media-delivery/photos-hd/6e8aef7d28e1b3764c99a527-f83aa1ff124e31eb.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 472104,
+      "sha256": "f83aa1ff124e31eb87f720df4f19a51a10e7b9388f24e76febd7b9ca12a3cd3c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4253.jpg": {
+      "path": "/media-delivery/photos-hd/b636b1a890f7a983046c3502-72fb3b97699af8dc.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 475781,
+      "sha256": "72fb3b97699af8dc4d334e688aed76cdc27c3d04feca3add59ddf58a7a275f29"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4256.jpg": {
+      "path": "/media-delivery/photos-hd/bbc4178101645cccece5d8a1-05709f7a8e385cd7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 374567,
+      "sha256": "05709f7a8e385cd7eefed182c7065d3c2b36840bb24044d0f0bfe530b3a0f941"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4259.jpg": {
+      "path": "/media-delivery/photos-hd/815c4fa92b1732ad1c000ebb-6a0ed48a869a1b95.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 401667,
+      "sha256": "6a0ed48a869a1b958283a1e55d0308d42659bb1d991558e4499a5b0c6b3f54a3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4262.jpg": {
+      "path": "/media-delivery/photos-hd/29a39aa5188087562f7cf627-b76c527a72aa2df9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 398940,
+      "sha256": "b76c527a72aa2df96d17cd3dd6bd96c96510bcce6023338ab187f918c1a80972"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4268.jpg": {
+      "path": "/media-delivery/photos-hd/c96212de52cf0557f3d56739-d7d98b60a96f1c30.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 441574,
+      "sha256": "d7d98b60a96f1c30aae034afa95a0821b92fc86d910a818e3bf32ef5089b8ff1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4271.jpg": {
+      "path": "/media-delivery/photos-hd/2fc149c0edfb6022f7b8ffcd-56d11ac4ec728c6f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 542950,
+      "sha256": "56d11ac4ec728c6f679345dca0d74a37b6833d0372b7fa028ca93d8dd911accd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4280.jpg": {
+      "path": "/media-delivery/photos-hd/df64df6b761d5d31672121d8-95b907e8c207d3f7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 453815,
+      "sha256": "95b907e8c207d3f7d950e3d11cea9edf9cab7184c23aace415a70fdaf45753aa"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4283.jpg": {
+      "path": "/media-delivery/photos-hd/733329097080f20b44cd20ea-7403c188e1c571d1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 440589,
+      "sha256": "7403c188e1c571d11cba97a94ed58b5fa6b7ac2a7d790f3c136efb09dd67df92"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4286.jpg": {
+      "path": "/media-delivery/photos-hd/25b5b5da981da9bdd7772c3b-c364d9073644216c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 415707,
+      "sha256": "c364d9073644216ceb38ead0987ed496a1c8109c6b0a8c2289713662bcb6f28d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4289.jpg": {
+      "path": "/media-delivery/photos-hd/7ffe8ab204c78ef5aa4e0f2f-8b989a7219604b8f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 321066,
+      "sha256": "8b989a7219604b8f9a37a32e9ef365e0e61c0b58bbe16f47ac91eb5be40a794f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4292.jpg": {
+      "path": "/media-delivery/photos-hd/d378bd3e4d7e2084bfc14961-9b8eadd145cad5d5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 599998,
+      "sha256": "9b8eadd145cad5d55d4acdacf442e15778a26fbf455b1deb62e3745edce58783"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4295.jpg": {
+      "path": "/media-delivery/photos-hd/5431fd85e5c61a8d1bff5faa-ec1b1b6d04cbe961.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 611760,
+      "sha256": "ec1b1b6d04cbe961b4736f28389052c832fb5dbff8e74daee941a793a77652e8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4298.jpg": {
+      "path": "/media-delivery/photos-hd/9e4065946d2f7a138bc81a01-5297316de54ed888.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 607048,
+      "sha256": "5297316de54ed888f35e376cad6f1f480657b87bf85b985763f09405e6e4fb88"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4322-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a5eb1785cce1a0a997bc1cc1-d5616343629b727f.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 736942,
+      "sha256": "d5616343629b727fb8f3bd115e22009e14de483742deab4cdc2b1942b0372df2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4323-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e4ece9381a67d5ee297bd5a5-a0acf549a11fb114.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 764876,
+      "sha256": "a0acf549a11fb1144f01c3406ade5e506a580bf3e618dd10e530279b84c156f8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4326-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/24b59087e9af9b7ea07317f3-8eec831ee3a616b0.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 501519,
+      "sha256": "8eec831ee3a616b09fc376af0dc2c828e1ef22942f7ef4c0466fa7aa3e540651"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4328-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/0a9c4be80af18ec5f1d1b1b2-b6d903ff8e9d9cfe.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 448289,
+      "sha256": "b6d903ff8e9d9cfe4de78b950b614db76dc49f65d8968bf925a0de69bad1dc38"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4330.jpg": {
+      "path": "/media-delivery/photos-hd/66acadcd36cc80e95d819a20-57478bcd78ae9ea9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 308466,
+      "sha256": "57478bcd78ae9ea9941a87bf29cab9c6b05589d0bdcadb0faec9a71f03cc42f3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4331-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a08890ad3591da5d5acc897b-51767e17d465f7be.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 334417,
+      "sha256": "51767e17d465f7be2d3ff5df703816fc7eb560737878904e3eedfdc6f4a02412"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4332-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ee9102d111193faf10e1d6ca-4ce06033c465d8ef.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 314867,
+      "sha256": "4ce06033c465d8efb2bda1635ff786a6bd7d452b42ccfec20f1244e7deefd9e1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4333-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c2a5855f91a9d36e5f212eb8-d4ef2114ff14ccb5.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 298028,
+      "sha256": "d4ef2114ff14ccb56d30bf2bb4adaa37b3917e3c71d12f391e1ae37c2e847e5d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4334-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/2fd277f0cdee94a581cd3e58-56185e05b503897c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 361252,
+      "sha256": "56185e05b503897ca33623556fcaa10005005ff102f86253cf69e50dd3f0c14b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4335-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c724e5d13601c6d91dbe62d4-c189dfd78b7421f6.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 256250,
+      "sha256": "c189dfd78b7421f6c82bb049a48b51c1d7bea4c675cf25ba6ccebe87dbbbc92e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4337-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/89bc83c9e5c04a06ab60e7c9-d971683d5b576f5c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 493554,
+      "sha256": "d971683d5b576f5cc127249c8d67da28b5bc1a57c89786466977ed98f1e403b8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4338-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/20fc2950aec040de2d5b42be-b0b02de3cafffad3.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 514817,
+      "sha256": "b0b02de3cafffad322a08f798209618beffdd944014813b6836b85591836738f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4339-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/cf961a433ea8e0e7f3d6c93e-7e51dfdc26d85c11.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 228144,
+      "sha256": "7e51dfdc26d85c115616c4eda9bdf3cb5ed1b45378e0e00272710a65adc3960e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4341-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/8bc08e9a4ec3c6ed6d039e13-3e59099696e6a208.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 402894,
+      "sha256": "3e59099696e6a2088cbc3cd779be24b3f227e8d43c0a13af45e52b9a2f5588ac"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4342-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/297a941b59619bccfb006101-ced5f47ac32a911e.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 471268,
+      "sha256": "ced5f47ac32a911e9cdffbaeb28ce34bb1a6d50894bf49aa09c7afb00bcadfa2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4346-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/5a65ac0b09f2f80d80ebff9f-c95650b2a64bce3e.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 224560,
+      "sha256": "c95650b2a64bce3efa5b832592fcffabb09e9a081bef5f300bcb6e81afa1819e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4347-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9f2f42961b95d90d7f63ea68-fcbacdaa0a06ab4c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 491926,
+      "sha256": "fcbacdaa0a06ab4cf483a8a3815e330cae8433d23cf90a6d2d281cf12fa49bf2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4349-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3552936a4538efa561e6bab2-bb0fc582c5190098.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 384322,
+      "sha256": "bb0fc582c5190098a2f0dc3a92adfe02c3429ab060a9a533db56f0b2e2592546"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4350-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ac27d807ed2ca148c26b3b42-bb6024f67e4eac82.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 365389,
+      "sha256": "bb6024f67e4eac82632daec4a3fd9affff28c7f641e70dd4983131ee3f2d8acd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4351-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/fd9fa8fc4c4d351839894e1a-9f5a156b475fdd55.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 467598,
+      "sha256": "9f5a156b475fdd55d49290ddd2ba5b44017f059528b8794cd6ee749a2afae50a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4353-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a1a7134b7d706e669b462066-ae094d53ee120057.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 441382,
+      "sha256": "ae094d53ee120057b71841529f23fda4c9503a6c2a7fb05ef60b29e8c0d17f5c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4354-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e550068e38965ead3dfcbeef-fe72bf7fa2e017d0.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 540689,
+      "sha256": "fe72bf7fa2e017d0cbaf3b4f217260fcdd6273eaf5f2e9f97c1ceb7ee10aa404"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4357-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/41527ff7ce5034657b789483-e20ba3db9f7a6c87.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 762112,
+      "sha256": "e20ba3db9f7a6c87e96bba6a1cb892cf3c5abeaf1a0d12828d1bd08ea5843ece"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4359-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a364d7421c81803e7ca86aa9-27bfe0494f9c86b1.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 748980,
+      "sha256": "27bfe0494f9c86b1ed3d08411a8ab240d096ad8600fa2d632c7630c9d4355ecb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4360.jpg": {
+      "path": "/media-delivery/photos-hd/010f68c01dd0920d6f836012-bafaf92fa0c09812.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 453878,
+      "sha256": "bafaf92fa0c098121b7a0086f459d2dd305e061a8007958a86bce43150faea3d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-7/IMG_4361.jpg": {
+      "path": "/media-delivery/photos-hd/e1c4beb2bb7c4ee5d9cc7fb1-42d8e988af1c736c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 459054,
+      "sha256": "42d8e988af1c736c1b92cb969b03b1a9da34099048fb7b64ef8814c0c148b9a1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2594-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/afe2cdabc4d0de93b6c6d61e-7a3f03ced93c0e8c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 457279,
+      "sha256": "7a3f03ced93c0e8c901ff3c426d0c29ee2e3b371dcc7e09e45d01a74eff728ec"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2597-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/1a912fcf8b56f526441842a2-e830374bee7a63dd.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 393615,
+      "sha256": "e830374bee7a63dd985b6e535b75b3f5c760bd1849912adf0b922b1082cb6eda"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2606-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/cb20d2075d509dff4fc64e51-056208d55cdf8e5f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 476102,
+      "sha256": "056208d55cdf8e5f15feb0f8c3f7dc0e5a2897ec2a0dc7eae0865163b3166788"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2612-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/ce9adaface1f94c980ce6af8-56f8f22418b50980.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 447757,
+      "sha256": "56f8f22418b509800e5cf8fab6dbb819671dceb3fc5899ec0c66ffa15abac368"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2615-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/c922e987748ef3525e4a978c-b40c77727c1a4c16.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 431990,
+      "sha256": "b40c77727c1a4c16fb8cd8d188452a134c3493f3bda0f788c4d2dae29ff12a06"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2618-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/9fdecb1d932413705567bb00-a1b936b49a5daf2b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 436410,
+      "sha256": "a1b936b49a5daf2b9e74d7a61ba0c04799c9adcf44a7feefa7a6471a4280c9d1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2636-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/77cb6235ee931d335a93e6fc-0220b68c2c3c18bc.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 496097,
+      "sha256": "0220b68c2c3c18bcb55ebc32faf76b039bc26d521f1a990228a47fe6a9027a75"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2642-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/f02669a8c6911a594fb2dcce-55a957c0cda6d0ed.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 441772,
+      "sha256": "55a957c0cda6d0edd91db7ec590b0c4ecbb2307c191192af02f7598a7dc36a09"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2645-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/024e1c0a9883a30947976b69-2da8732b0eb1915e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 411849,
+      "sha256": "2da8732b0eb1915e0c093a363fa3200d550eeca6b57033197445d1226fcc8cb8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2651-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/981e37e8de23b26a473795b3-da038305fbef32ac.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 447050,
+      "sha256": "da038305fbef32acef861c1f84111ffcb41c3e0ced2419aa0de12f343e3c64d0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2654-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/ca8a195187ebc49631537d2d-316f7b473fae1781.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 460583,
+      "sha256": "316f7b473fae178104004df962fe71a6a6a1793bc22a6f79972b1e510d9644a4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2657-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/f3627b2aa5c9dbc96d3daecd-ef7d58f8306cb984.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 360703,
+      "sha256": "ef7d58f8306cb984af0acb6fcc9186337bb9e65f8ba19a9ffd2ad2438d2369c3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2660.jpg": {
+      "path": "/media-delivery/photos-hd/0f0b61efea77a4528283261b-dd539f4b473177cf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 444665,
+      "sha256": "dd539f4b473177cf3e44b7077aa0f033f38204877643afb6fb0031b20d3399e1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2673-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/85a04b44509c6ab03f015456-c0a44308c83d123c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 291021,
+      "sha256": "c0a44308c83d123c04e82e5361edf8dbda3bec86653501a5016c68dd652b6045"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2706.jpg": {
+      "path": "/media-delivery/photos-hd/607cd31b674d484ba8d96fed-584d3e91ac043966.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 399894,
+      "sha256": "584d3e91ac0439669b6ed73c7fef8371e13a6441f1f29ebfb684c04d8354a341"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2712.jpg": {
+      "path": "/media-delivery/photos-hd/113d6c2a1364c399da897737-60e033a4a57a63cb.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 377136,
+      "sha256": "60e033a4a57a63cb4b364f138fa8eeba1fc7be00e4d7f88fb8f300fe950c704a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2721.jpg": {
+      "path": "/media-delivery/photos-hd/7f9b163fe77e72c53ae164fd-44aea2cf6adb493a.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 424712,
+      "sha256": "44aea2cf6adb493a169de2696d8a2eeed0f2ad6d7ef142826e1b4d4c6aed320d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2733.jpg": {
+      "path": "/media-delivery/photos-hd/2d5832e8f16c21603c06e2ec-d4fb7d3c7efa9ca8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 495256,
+      "sha256": "d4fb7d3c7efa9ca8b40514c3c863afe013087ee34eff35e5922bd37848713adc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2736.jpg": {
+      "path": "/media-delivery/photos-hd/acbb1e9fc2259ed92c584e37-0b422abb5436d063.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 513796,
+      "sha256": "0b422abb5436d063a1dc38ea04fecb23a140fdfa6d9aaa0dcc2d6f9969021d52"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2739.jpg": {
+      "path": "/media-delivery/photos-hd/2e775f4ae29681a654226090-5abf39e4a4df0940.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 409881,
+      "sha256": "5abf39e4a4df0940991b6882f1b3ebc8be2dec56c7b7580182a0ae54c4585245"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2757.jpg": {
+      "path": "/media-delivery/photos-hd/5f1194e096dd05478cfb68d8-d9fefa82fe098a00.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 458224,
+      "sha256": "d9fefa82fe098a009af859ad0179eabffa7ea5caa079c5703bc5cc6eecc92239"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2760.jpg": {
+      "path": "/media-delivery/photos-hd/f8704204fcfd94307b094cc2-16e816a37a857571.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 429303,
+      "sha256": "16e816a37a8575714624fb57816ca84ec4de10ed6d8a0ecaedf6016cc54fe9ca"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2769.jpg": {
+      "path": "/media-delivery/photos-hd/24d295c9eca4cf1b3111e8bf-0addec6c3eadd54f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 448998,
+      "sha256": "0addec6c3eadd54ffbe2b9e2595d0b815430c9813f37f8c60e538d6cc4230494"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2772.jpg": {
+      "path": "/media-delivery/photos-hd/deeea666d7148b2af241936c-81f394b672b08f77.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 519600,
+      "sha256": "81f394b672b08f777e09439f21c748e1522687feddf8c0ceaf256f3839f08149"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2775.jpg": {
+      "path": "/media-delivery/photos-hd/fb6752c7431536057565ef3d-4cf61fa80db7b6a1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 485702,
+      "sha256": "4cf61fa80db7b6a1a0bceacaeff77f7a23e1f7ba1d40a94597eba013f44b8ff5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2778.jpg": {
+      "path": "/media-delivery/photos-hd/4e5a7718ff2bbd0413831812-8350ce04d87c3143.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 425026,
+      "sha256": "8350ce04d87c3143c8ea01d6bc4e234ab849038c530425fc69f9a1bc16a139b9"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2787.jpg": {
+      "path": "/media-delivery/photos-hd/66e950c3b11d7362e54af9c3-0c2e6cf41c6cae24.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 520757,
+      "sha256": "0c2e6cf41c6cae24a346fbab6de9f24bdad1caa1b9d1ee975012b075b5f046a1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2814.jpg": {
+      "path": "/media-delivery/photos-hd/f3556138bfb86b1829937851-37498a28cc964e9b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 507094,
+      "sha256": "37498a28cc964e9b30e70f882a6785ebf73e74d8111d2534c05a4321ab1fc739"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2820.jpg": {
+      "path": "/media-delivery/photos-hd/f0c092b3fe0aaa78d4779c1c-b5abf823a19fcd80.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 412739,
+      "sha256": "b5abf823a19fcd806cbce27ec88f2e37f1ae8c81edde0f1beba8626f3d0376e6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2829.jpg": {
+      "path": "/media-delivery/photos-hd/d6b36e39040d8afb4e848912-25064b9f7b0108bf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 385261,
+      "sha256": "25064b9f7b0108bf3da865df11ccd64f87ca3cc5e7a6882a3742d8b92ae2f06b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2832.jpg": {
+      "path": "/media-delivery/photos-hd/c0fd5b3bc3e433b744efb93c-d87ef9963e441cf3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 425945,
+      "sha256": "d87ef9963e441cf397503d6f7e430b1f87711b30ca729a6472a33040f341f255"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2841-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/64eafb167ddaca0c44a222d3-2f493bceb4382874.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 325448,
+      "sha256": "2f493bceb43828743bdf614d4e9b0399f8634d9697ea9715f0dc5a5cfa6aac6d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2842-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/f2de01069d310e38ae172c54-0f319e51a1cffc56.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 310974,
+      "sha256": "0f319e51a1cffc56970ee423542f5fbbbd21107ffca3f10b628bb040bb693a9f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2843-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3c00954e3bc629eb66e7183d-4a950cfd45e3adaa.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 387153,
+      "sha256": "4a950cfd45e3adaa202b92935a882297f853b9d2e25fbece92d4fbc92859bb25"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2844-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/702a384e28ab6ccf101a4a50-5f4dd7deac3e9614.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 361477,
+      "sha256": "5f4dd7deac3e9614f3e11c0e6f7ee1c24e975eb1f7623ac5005c9cf8bace7130"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2846-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e6819ac57f9faeb256957332-b0201d9b3eddacdd.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 354269,
+      "sha256": "b0201d9b3eddacdd9e2c8e769a6046c57e5116be4de3e7a05d3b43487f1285be"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2847-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/b49243de4237b32dab76c26a-68e1e24359b3f148.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 290614,
+      "sha256": "68e1e24359b3f148e6e4fbb77a3a33847ebb7e12aba9bb5a0d348323166eabdb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2848-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/df51166e1708d238863eddcf-911f9c663b80a79f.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 381991,
+      "sha256": "911f9c663b80a79f1e313e4c1bf6b2b8dd80561f96457b3daae1698eee07d893"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2851-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/1c5dd9bdf84d392e957f15d4-605913bf6f60db23.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 542450,
+      "sha256": "605913bf6f60db23df78c6e47f51e99d282bc209413e0af065dcc26113322698"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2852-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ec3ebc9fc41df8bb135170c7-51472731d1fe83f9.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 534907,
+      "sha256": "51472731d1fe83f971d0caca92c768e6b08fb1894d9a565804a20b39fe8f6175"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2854-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/8bd69c7609208774da456922-d2f988fdecca619a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 605357,
+      "sha256": "d2f988fdecca619a46443a42dd197fa25f99d2eb27957fc49af4510ad8d0b427"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2855-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/5f0ab4a05eb9d5cda845096d-14891902026b26fd.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 461099,
+      "sha256": "14891902026b26fd66ab5a97697497692cf712215e61d8b7720d3aaf03c3d786"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2856-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/f2dab65f3dee311cb317e20f-711f309cbe736588.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 361487,
+      "sha256": "711f309cbe736588cf5d21cab742b9ca1bde5afd86ab93dedaa2bbc6f615d987"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2858-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/0044c6b73fba18bcfe6d4eb5-71135f93c61066fe.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 448259,
+      "sha256": "71135f93c61066fe917bed412b04cd13f60301ffdf45e67883d37b0d51cbf6a7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2859-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/f2eb1ef8e3b63389cd12a43a-f8530c03f92c7776.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 436310,
+      "sha256": "f8530c03f92c777645595f772a3167af358eae67c7f095c21cc88abb7fd41c03"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2860-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/71adc809f7ade9f002267df3-f414a36352559c52.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 458950,
+      "sha256": "f414a36352559c52f364b6c22652130fa688ed7c970dc0c55eaccd905f10b7be"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2861-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/33a0d992e80470d7744a6e27-44575e30d66b685c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 459267,
+      "sha256": "44575e30d66b685c7ca78b0fdd40ab3cffa0358d966c5d261a7ffd30f7347ba9"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2862-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c5f83d0ce70a38ac53acf6be-e6b4062cc7c06d50.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 317622,
+      "sha256": "e6b4062cc7c06d500c148c9b37274b215b3d08b17ad5c1fd53b9efbc09079de6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2864-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e00b0c7bbabacaab30575e8e-fc328263e3c32750.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 352880,
+      "sha256": "fc328263e3c32750ce8ac6f7fc4aa2c77b7a951ada85b670d2d85a3e0d8d70ed"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2866-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/33d1cca099368fe29c790b2b-09ab9e205d979d51.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 540809,
+      "sha256": "09ab9e205d979d5142d368c09fd7a07688785b560143f8953412fde6622c384a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2868-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a427d6057440988d8d57aa83-16f75ada770f46ab.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 266805,
+      "sha256": "16f75ada770f46ab80feb104a94754af8f5d653aa7754148b2b416d98a5142eb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2869-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/f0d0e1e33277b91b52298725-248309f7c2384d59.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 276554,
+      "sha256": "248309f7c2384d59e9222bd27c66adcab6cd15c8dda16f9375787653336f9dac"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2876-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9000613e13735cf06eb0d070-7250c8df67607402.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 531049,
+      "sha256": "7250c8df67607402bd1ace8ab64c99e3584eff27128f52a22a550927bedd5abc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2877.jpg": {
+      "path": "/media-delivery/photos-hd/2cb1f3d7584b8994f4b736f7-40caaebb9b98f12c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 334691,
+      "sha256": "40caaebb9b98f12c18c2d876ad0a31a528c84dbc7e077cad74de899a6d7dda6d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2878.jpg": {
+      "path": "/media-delivery/photos-hd/05ddcd983e3c527e0a6e085e-d19104308b6cd925.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 328568,
+      "sha256": "d19104308b6cd925bdf22a41659b2460877a4c762617cf7ed4960d017641f41f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2879-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6f28c5badd699d9addf6f909-fdcdcc7e5f13f884.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 513152,
+      "sha256": "fdcdcc7e5f13f88420069538276423b88971978eb73a7f5d2b01a5b8b5a0ed60"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2881-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e665c6beddc3ba657dda3c49-4600ad3f149a9cd2.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 219309,
+      "sha256": "4600ad3f149a9cd2ec0984bffac48ae38dc23da375ba7cecdb9c57125fe0f8b6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2882-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/dd9c690521c6ddfeb22a1c17-b8b9d3014895d135.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 265472,
+      "sha256": "b8b9d3014895d135f126ac376e9074feba618a2978c85f04e3e3d729b5edd42b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2883-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/847bab4125198d341e93625c-0e3fe042f139c0fe.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 292348,
+      "sha256": "0e3fe042f139c0fe695b0519b6eca1437af66d216a9b45c52ff363c3f426ab00"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2884-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/d864008d98e3463cb174b1a7-4b745016c26cacfb.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 407638,
+      "sha256": "4b745016c26cacfb296abb993b3ec071462282434004038eaca357c2c9c613e0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2885-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/98a9c020985e68dfa600710c-8f89ce0a8007772e.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 382575,
+      "sha256": "8f89ce0a8007772eacf0a2bd8de70719c1e78fe70e987ce2fe6151547662358b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2887-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/664ea2ae2ef2a7d92aee49fd-158649684ef9790a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 442936,
+      "sha256": "158649684ef9790a9179af45e58dcdb6f8b942a5310ac43ddf59e407600843e1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2888-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/85bd469f5a4df9235dce3e6d-9ea5c5756998b870.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 421010,
+      "sha256": "9ea5c5756998b8701b2e534d24b366ed635737d94c509fd4e6b4d46d33ac1305"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2889-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4c28ef63d9d6679d1668e1fd-702ef7784f1ab4a7.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 370489,
+      "sha256": "702ef7784f1ab4a7b0c7544ca895e1b02eceaa255f967cad62c2320d9a4757e6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2890-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/8497d1d870142cc70b5b2344-83fd0c3e814227c8.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 363104,
+      "sha256": "83fd0c3e814227c809a818e7787991a6d5fbe8d54781e72c466d3b69046027bf"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2891-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/135ce7ad8b38ae8e1c4754e8-0909f03356d6139c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 423481,
+      "sha256": "0909f03356d6139c125441aa3c8444dc29c0aa0609811834510666ccdad33c46"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2893-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c959ff1881bbd801c862336e-c869175a43b8589d.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 385487,
+      "sha256": "c869175a43b8589d0db31c704acf9b7627af7744b253403d99b407210d049455"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2894-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/bb53f930764c15a6dd1bf298-776b372cc7eb0220.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 356298,
+      "sha256": "776b372cc7eb02204d7bfdc696b6f669a1baa2149bcdcec3b7ba791c35210f11"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2895-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a5cb96b8d897a58bcde2726b-49e06f4f794973e4.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 330479,
+      "sha256": "49e06f4f794973e4dbad615be036eb0b91b8a828c0aac796c1cd76756d2908cc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2898-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4a0bf88d64322bf271ffdd94-76f65a9effc8af15.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 407839,
+      "sha256": "76f65a9effc8af154cd22d57f866769e512f3c5373e257e1c14be85154667907"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_2899-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/563711ce0288eebc6522c5f2-a0d65cc9bce470ff.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 413352,
+      "sha256": "a0d65cc9bce470ff4c6cef121daed731083a64f0df6a70e9affabc37fb0ec5e4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3521-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/4a75dbe9a389cf2bf42d5d28-f712a37b02a181e0.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 627878,
+      "sha256": "f712a37b02a181e01bf95e8c4ba848cc59a022dd3309b9d34e9f56117fa0fa06"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3527-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/18025a146b481f56cbd66971-b60ce1ddf5d25ffa.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 463016,
+      "sha256": "b60ce1ddf5d25ffad982fe63cf161a3669e9215d33e5c65dbb39fd6afaa44176"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3536-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/5c4129f668f60a88f52dad67-1856b88e724b63e7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 478263,
+      "sha256": "1856b88e724b63e77efb46f2e5bcdd92b9da48bf2275a08fd478c7443bcf0357"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3542-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/5190c7f78cfb6c8fd0be51d9-c9bcdffabdf65ee5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 404828,
+      "sha256": "c9bcdffabdf65ee540fa0475f0e01c091f248c82713733db4f56507141fea4b4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3545-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/939018aa77508043211e7c03-169cc9c3fd214cb7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 473578,
+      "sha256": "169cc9c3fd214cb743f21430bc3de7b5d600473764288befec09a01a447408ac"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3554-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/75b8534d90d79800abe1fac1-dc961b96890b4baa.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 483609,
+      "sha256": "dc961b96890b4baa2eae14f5a1fc0dfb4c88836002392a0b9a83dc58122775f5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3557-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/00e14e068191d8398ae8bf4d-6340bcace624e6cf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 410676,
+      "sha256": "6340bcace624e6cffeec7d14bfdd90a1ca05b90dc934c806b1031c5c279c3163"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3563-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/5d378efa5f7b1c518cfefa79-d34190885d7085dd.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 440722,
+      "sha256": "d34190885d7085dd9fbf7708bbbafd31f710314e9bf396765941dd7c22522869"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3569-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/d1d81ac5512ee0af1939564e-a11d0b125bc847cb.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 240378,
+      "sha256": "a11d0b125bc847cb7e1d5928d8af9f8696f18f4b6cdf8d538e8673f0eecba139"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3575-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/0683dd6f94d9c7e66e50d452-91d039b3cef74601.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 184751,
+      "sha256": "91d039b3cef74601cb4dc4af223436cbba1d6ce98a9c8f1c342c44b4c115907f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3578.jpg": {
+      "path": "/media-delivery/photos-hd/dff7eae3ee978199bde91baf-45e7c13dc795ab32.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 247106,
+      "sha256": "45e7c13dc795ab323eb2e7b1d44039e1f191b7b4b44155fdfaffdf1bcd38aec5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3581-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/3ea6ff056c0932ffc80c71ba-57144020d26109d1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 289191,
+      "sha256": "57144020d26109d1fb66e1ebbfbab59ee5b84ba31855f57739b2114cc2b0c72f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3584-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/00646068de09438ad3e72d8b-f4818f294f2f92cc.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 225442,
+      "sha256": "f4818f294f2f92cc0232db4bd8c255400afa352a5e78dbe26ba9d68244088ad0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3590-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/6eff21872e701f2055c4d386-4760151c4d5d3545.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 389276,
+      "sha256": "4760151c4d5d354510286454227c8fb01b342db032f4c1a21168217b438ad778"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3605-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/8cfb44179c3c4ee193069b2c-2f2da0c524a70907.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 438033,
+      "sha256": "2f2da0c524a7090702ae639a53c039d811a6f26c9ee56796b9cb5e3cc871fa45"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3614-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/d4fb4c2d6180d8065f5d299a-b79fd102fbfab062.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 515249,
+      "sha256": "b79fd102fbfab062f43240d13c1f9bcea32bbadeffe6f260f36bcc63ccd5a8c1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3617-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/b3721aae4ae0870ab42c5c82-99f252c5013ea8aa.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 494463,
+      "sha256": "99f252c5013ea8aae3b82ce725a8b6ca402f0133a64092060eea7afded63f670"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3620-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/14ff1a946ae4a1aac76a8d49-b86582211fc5d59a.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 399474,
+      "sha256": "b86582211fc5d59a49e41fb9d810a3fadb32dcc57d4102a744badc1cd08058b0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3626-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/3089d79038a5db7453c8df08-ab1471e739d0b409.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 489626,
+      "sha256": "ab1471e739d0b4096cbd22a612760be6f4b40165d229e05e1df3fca02fc18d93"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3629-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/c88b38343bfba6f8f8ea551a-492c8b9ca1aaa93e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 470511,
+      "sha256": "492c8b9ca1aaa93e15e077116048e8b76b1297a904ae4cb547fb1098de2eabde"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3632-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/fba261e575f25004f76e9625-eccb94bcae6b58b5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 403263,
+      "sha256": "eccb94bcae6b58b587be60263724ac059d09d38f5dc5b4fa159345326e96cde3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3638-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/fcc8d9869e7034ce8541be0d-edae6165f9f9e4ea.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 381217,
+      "sha256": "edae6165f9f9e4eab3eaea81e2ce976fa2fc65a5d0853cb72476519e2d2efd92"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3641-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/7977bca1d87b90c20cb985dd-0271e3b8ca5c81c9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 511033,
+      "sha256": "0271e3b8ca5c81c9c911d1d34ad2c7ab08e703d52cebcd5192ce559bd0eaee6b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3644-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/9e641b3bbe06ddb1ad386cf5-7e322a1b2d1fbfe5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 450923,
+      "sha256": "7e322a1b2d1fbfe5b4a8a649824899de19a99d309e255d117546c7612da29f35"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3653-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/de9fa13e76f7f25fb1c52846-29c3e5c8d97183f8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 402320,
+      "sha256": "29c3e5c8d97183f87e5f0f7ba23b6957cee1f63322b55bf8a56e1e02f9bfbfa2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3668-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/e121f8373d3a5ae90db8f10f-478db128c2ffbc31.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 520626,
+      "sha256": "478db128c2ffbc319eb4405fe7a3ff75e1360b2f1431cb3b571591999fe34c0a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3674-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/a05cee21231c38a6c19c626d-7a7636ad0d84c10c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 483127,
+      "sha256": "7a7636ad0d84c10ce0216d5e0f29e1e024e155837fa97eeabb3928976ccc8d15"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3677-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/05e4d0816f870d4755bbbc3f-5309232c33e11c43.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 574272,
+      "sha256": "5309232c33e11c430ba09fe96dd09011fd25b43c09c71f43adcbe544c28bab8a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3683-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/7ddc4021514585c2ed3b75b8-f818f07ab44a291b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 530509,
+      "sha256": "f818f07ab44a291b69978db3338fd06ad0a8574b04d542ba8cfcd7beb7953226"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3686-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/292b0d8c8f966a91b02f43fe-15d724d3b4509690.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 526675,
+      "sha256": "15d724d3b45096908b2d4c7e5898829dc4413dc53dc225f8d4590ed8bd96daf8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3689-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/c8a07c8975bce6756d2b49b3-6d5f2d3c96bd4022.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 580191,
+      "sha256": "6d5f2d3c96bd40221993eec3f7f1394d0209bcd8290858a34a0352a2ea82885e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3692.jpg": {
+      "path": "/media-delivery/photos-hd/318b6c313a60c225954bd8ae-2136072eafba6bd7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 572827,
+      "sha256": "2136072eafba6bd71c9a57a60ba68c7ff253c10eff4fe5c23a083065dd1ec72f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3752.jpg": {
+      "path": "/media-delivery/photos-hd/e2c0df1fa4b7cd176fadf658-92642944b8bf1666.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 333653,
+      "sha256": "92642944b8bf166652768658f32ea66456e84b250119e872834f378dc65e3392"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4362-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3fb08eb7f4b13edf269a8160-e9654e51dfbfe893.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 626547,
+      "sha256": "e9654e51dfbfe893b65ef311d8f62dab1ff29f076664420d2ea79d22fd06f6e4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4364-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e36229ac5c46ef183badccad-790d4db8bc5c0cf3.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 631985,
+      "sha256": "790d4db8bc5c0cf3dfcccd78528b2acdb20966413697c01de1d515352ead08dc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4365-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/1e47c0bf9399c35eb6a1566f-0a0be6bf47ddbb2e.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 610288,
+      "sha256": "0a0be6bf47ddbb2eb56af9832d0709ad3da63c30544fd02999d96f914c3aac12"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4366-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/8849b76a2b203ae004fac81f-359dac6df71c0639.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 611788,
+      "sha256": "359dac6df71c0639ec04177efcd9308988762e32420dea7d38c3fb0e7a2087b7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4368-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3799e02ce4b724860a68eb4b-403be889f3685eda.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 465841,
+      "sha256": "403be889f3685eda5fd1a09e5af46adc46822b2891a47c79dcbf2c561b56c295"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4369.jpg": {
+      "path": "/media-delivery/photos-hd/c11c9b66c10c474e46c22789-b28d0986d0dd431d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 409920,
+      "sha256": "b28d0986d0dd431da1732eb946cd2ec11135a7e161c740ac74db9860b0a23678"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4372-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/58fb3512f1b393afa2878182-3ab767a5bd7dbc5f.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 272534,
+      "sha256": "3ab767a5bd7dbc5f282ced6ab3569826daa356700b9d16801e1b3516ba97b0e6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4373-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a5239cf5136f286555eef033-8b8111980dfef7d8.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 372096,
+      "sha256": "8b8111980dfef7d826db99dc30cef2c0e216aa1fccf7bbb5c89585d1434af3c1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4375-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ed7eee75845b7c56bef98302-13e6a9838404f439.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 460374,
+      "sha256": "13e6a9838404f439a422c75a9cc6010f6541caf1a538b8d5206a052b94112fed"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4379.jpg": {
+      "path": "/media-delivery/photos-hd/9f202a300c07641b3b1109af-fe66bea4857ad8f8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 300539,
+      "sha256": "fe66bea4857ad8f8baf10d352534c478b8d3f3aafee99278e8cee57b8e94b330"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4381.jpg": {
+      "path": "/media-delivery/photos-hd/7ce3fbc1f3cdd70b2416087c-959f1d5521bf4cea.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 358552,
+      "sha256": "959f1d5521bf4cea9ee48e4ea46f6414462d336a390be68d8e9d946b42471824"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4384.jpg": {
+      "path": "/media-delivery/photos-hd/e542aea101652fd9508cda08-57de1e93e56e7a24.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 385856,
+      "sha256": "57de1e93e56e7a24a84a276066ac594ab256c5f0524a9bea93f2ea5d903b861e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4386-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6604c929310ced062b3718c0-456ba66194f13b33.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 448840,
+      "sha256": "456ba66194f13b33c3384d25d315ade12982d10ee9ce85df40783287f2a8cf5e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4388-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6a3f9d73ae499564e552ec22-9deba02a9d45a2d5.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 500960,
+      "sha256": "9deba02a9d45a2d50d4284042d43b88b0dff333bb56d7ad78ebaf8cda5fb8a50"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4389.jpg": {
+      "path": "/media-delivery/photos-hd/6574e1e0939fa5c909667cf1-2f780615d347ef50.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 409194,
+      "sha256": "2f780615d347ef5018398093c61299a4a194be543fe7b39287cc900b33ce1923"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4392.jpg": {
+      "path": "/media-delivery/photos-hd/e9a32eaf9c3a33d9a4904c53-4585883d40fe7e02.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 442566,
+      "sha256": "4585883d40fe7e026195a460a4396b87ccd1fedc761ae10e497009baa579b52e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4398.jpg": {
+      "path": "/media-delivery/photos-hd/3e4b1170ce047b921c1012c2-572a9aabded5fb09.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 441739,
+      "sha256": "572a9aabded5fb093031486149b85c09172ffc554e34ea91a2ad46e3be70894a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4401.jpg": {
+      "path": "/media-delivery/photos-hd/9d5b5a1343de6ebb688d6722-0aee3992edd34ada.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 464407,
+      "sha256": "0aee3992edd34ada9ba956ab2169f8019730deab01c14026bc973528c43b97b7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4404.jpg": {
+      "path": "/media-delivery/photos-hd/5f9d6d6fa7bd0ed2e7bfb09c-042b938b97b9e88e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 406148,
+      "sha256": "042b938b97b9e88edab149eec71420ff4714c2d12d24c60a95c51564d5f98cec"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4407.jpg": {
+      "path": "/media-delivery/photos-hd/b9bc947b4daa53e183005c03-0cdfd30545976d2f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 409413,
+      "sha256": "0cdfd30545976d2f3745371f4b6fe0d917efc87e7bd091fe368f2f5f65a49917"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4413.jpg": {
+      "path": "/media-delivery/photos-hd/c3890a8af3bc3dec2caf14ad-9082f9d084307a32.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 424913,
+      "sha256": "9082f9d084307a32a0120a0af45e1fcadc354d11836a8f97b2e6f3e0f9b022d3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4416.jpg": {
+      "path": "/media-delivery/photos-hd/c521b05d4a76abc5216ca04a-ecff5553c780b2ae.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 478460,
+      "sha256": "ecff5553c780b2aecf7e0f1c9d61783a034695bc9091884ebeb58bdce5a4dc31"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4419.jpg": {
+      "path": "/media-delivery/photos-hd/a8d88c21e53337c3e5c0e038-aef008e65913387e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 480821,
+      "sha256": "aef008e65913387e847778552112d09a12a8ed614c9de4d905aeaf080c0c1531"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4422.jpg": {
+      "path": "/media-delivery/photos-hd/ff8939c13ef10e6a3f9100b0-e81875d099ee0db7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 434256,
+      "sha256": "e81875d099ee0db72453468563c67112b3ca5d7b98633e024e7e4def78df828a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4425.jpg": {
+      "path": "/media-delivery/photos-hd/39b86a7cc614fb3a5b475e9f-d745f4eb7a25a46c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 569526,
+      "sha256": "d745f4eb7a25a46c1f08bbede8a98ba91859674508806a5de93a533e7b4b4fb3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4431.jpg": {
+      "path": "/media-delivery/photos-hd/6c463a0d18bd6fda203b5b9b-53f9bcebac88fd89.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 588810,
+      "sha256": "53f9bcebac88fd890f2a411abd8c7ed7a10ea9a6598a049c30b3481b53f16df1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4434.jpg": {
+      "path": "/media-delivery/photos-hd/bd147a881baadadf080bbe41-db9d8798366c9622.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 580054,
+      "sha256": "db9d8798366c9622fa999c011555520660d8509f6c2fe8a96e86ae869534124b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4437.jpg": {
+      "path": "/media-delivery/photos-hd/e4237f4223c6de0e2e1d9524-d40b38f24ac34852.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 546458,
+      "sha256": "d40b38f24ac3485213727efc09573e21706447a16ed1dd140301eef3df012805"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4443.jpg": {
+      "path": "/media-delivery/photos-hd/2f74151d0e3f2faeaa39f67d-5e6a2c712ce679a5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 497902,
+      "sha256": "5e6a2c712ce679a5ef46f38eeccb26cef30bac08a66d0d3b9f51e542b74b59b4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4452.jpg": {
+      "path": "/media-delivery/photos-hd/1de3d6bcae2b82db6b9de17b-7454ef68d4eb2587.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 555579,
+      "sha256": "7454ef68d4eb258761695590b630d530c01e0dae0ce316504d753ae8270cc997"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4461.jpg": {
+      "path": "/media-delivery/photos-hd/a91167703fc5fb89df4b46c1-fdaa7cc33bf582f5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 438919,
+      "sha256": "fdaa7cc33bf582f53674b1c5730d9b239884e47efe3c93c04b792f3a285b870a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4467.jpg": {
+      "path": "/media-delivery/photos-hd/e0a710dd99d809b5d65421c5-bef292717ce3b206.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 446969,
+      "sha256": "bef292717ce3b20620a4b5ae3b52ee112236640311a9eaf5af63e16a2f855688"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4473.jpg": {
+      "path": "/media-delivery/photos-hd/403cf57de64a375b923e810f-1ea456a097efceb1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 539621,
+      "sha256": "1ea456a097efceb107c470524f5c75807acbe39cb0219e9557166aa81e633be4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4476.jpg": {
+      "path": "/media-delivery/photos-hd/95eb6e9b7d999ec0f389a8b9-77b8812317335678.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 394686,
+      "sha256": "77b88123173356781a9dcc237da7e1482b35f246372b3e6131f832ed4e7ffb5f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4482.jpg": {
+      "path": "/media-delivery/photos-hd/7b47d52e2686ffe47146d6ba-74722339a3b046e4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 454601,
+      "sha256": "74722339a3b046e480927db8e20387bf2a93ad628d0a76d10d3ff647e607e2e5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4485.jpg": {
+      "path": "/media-delivery/photos-hd/de6b0fadd90c89a255d57c37-9cede35efda8823b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 436612,
+      "sha256": "9cede35efda8823b52c2b8d0bbf3ad60fdee5b7ab87ffb34c6428c8b19eb0ff1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4488.jpg": {
+      "path": "/media-delivery/photos-hd/8e62a854dd040bd9cb31b95b-713831874700a6e0.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 551094,
+      "sha256": "713831874700a6e0a78d4dc4c94e9bffcb437f5b36ebd70fd2f8b0924c699d7c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4491.jpg": {
+      "path": "/media-delivery/photos-hd/7c64486cf80fe2ea7014ac0d-580729cacd700c86.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 503000,
+      "sha256": "580729cacd700c8684b7cda80fae64237b4703c837b3c3bba25ba4c08754e81b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4494.jpg": {
+      "path": "/media-delivery/photos-hd/3203a6ec897efb05be5f4937-bf9c9c9c3dafd160.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 471552,
+      "sha256": "bf9c9c9c3dafd160383e6f8d42fcec3dac029ad47ffc1157de0d6355dae62c97"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4497.jpg": {
+      "path": "/media-delivery/photos-hd/92702764f389afb72a671654-03fdcbe1f693cd09.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 454906,
+      "sha256": "03fdcbe1f693cd093efe8ca1bc5f8f2ab19b4ce7935f153fa6eeff167273436c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4500.jpg": {
+      "path": "/media-delivery/photos-hd/f26d8ef008ab388f4f5e00f0-e9387bc917841f5b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 419416,
+      "sha256": "e9387bc917841f5b250268cb749225052b9bd8bca89aeb350b8ad67dbe808d74"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4506.jpg": {
+      "path": "/media-delivery/photos-hd/6146be945dd7c853c9ad1a13-af9a8bfeb5b5054d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 411640,
+      "sha256": "af9a8bfeb5b5054d53e2d6286e98ad0c9975fe627c3596c265c9de17bdaada38"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_4509.jpg": {
+      "path": "/media-delivery/photos-hd/c5c8a412e790c40836007d0d-2851dcd8a0fd72a5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 428319,
+      "sha256": "2851dcd8a0fd72a51429e3a8aafe13eb0f2aa9ceb54d4bd03c4d1be4e73d71c3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3127.jpg": {
+      "path": "/media-delivery/photos-hd/3f367689b491a29f11d33489-24f89b015e15ccaa.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 443200,
+      "sha256": "24f89b015e15ccaac34c52bb99f5794eb6e17c96ef549335d068134e32c98fdd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3134.jpg": {
+      "path": "/media-delivery/photos-hd/35535d6be9739d019299b367-cb26b222ab2fbdbf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 419442,
+      "sha256": "cb26b222ab2fbdbf908413576740ba8e039fbd5c3f20535b67083e3d7110074c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3135-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/b6c61f988661060b52f58e72-08e65074c20d2eeb.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 618828,
+      "sha256": "08e65074c20d2eebb4db1055649e2776fac4b25fc868fec48f5a008e6ce0a8af"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3137-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c26be2e7e1204a8677ace45b-25b2a079ffd6f037.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 611416,
+      "sha256": "25b2a079ffd6f037c4581421f1bede2c95a96f7a7343cbb5148f9a279b6f8231"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3138.jpg": {
+      "path": "/media-delivery/photos-hd/8cb0176a4b9b9abaca8665b9-2a9e7ffc21708a4e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 455314,
+      "sha256": "2a9e7ffc21708a4eadf4f15d0826422203caaf2682a3b7692147df70f8be5e72"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3140.jpg": {
+      "path": "/media-delivery/photos-hd/2176370c4fa0b58bc094f7e1-84980945d970bf5d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 466289,
+      "sha256": "84980945d970bf5d160b94f16b3734422d287eb3a6d89fccf2384a4573d22b36"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3144.jpg": {
+      "path": "/media-delivery/photos-hd/1aa9216534dffe4220953e5e-81a557ed382fed13.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 399951,
+      "sha256": "81a557ed382fed1333b667d3084021f75efeffaf0edff11b6736b13ac845a907"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3147-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c21b51b2ac363edb3ca469c6-b328669c4df755bb.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 474257,
+      "sha256": "b328669c4df755bb779e411af9ffa380c0479f7b08302901a41c04aec55e99a6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3149-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ec969001975fee26d4a9db0f-fadffe11943204f8.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 526845,
+      "sha256": "fadffe11943204f86d5c2717dd141ea6c7d704c84cd49fefb860ca1970ec264a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3150-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/a02fd1420538e0c691a4bc8e-ee1085a070f1afc5.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 535102,
+      "sha256": "ee1085a070f1afc5c4012d9610fdbdbfcb7dfcb97408d88f9d213b29b797df3a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3151-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/731c28682efac4565a0be1a7-7e649eb19bc5cfee.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 485849,
+      "sha256": "7e649eb19bc5cfeea1b512b1c0c17c31ec5c0d5fee10a390402729af4b193ef3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3152-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/38b1b292d726b1ed90bc0e1b-9f50b9cd14241fe8.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 460996,
+      "sha256": "9f50b9cd14241fe81408d9837f8e300389f06f3013dff06e808d5ee68a700f0c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3153.jpg": {
+      "path": "/media-delivery/photos-hd/592bb866c997d9dbbf895f09-68b52cf29b4d7c40.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 457076,
+      "sha256": "68b52cf29b4d7c40196dde6fc259a488aa68763e75b27119af7d08381d96d188"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3157.jpg": {
+      "path": "/media-delivery/photos-hd/c42611f50380496d391b4438-c2e53f68b6b95bd4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 261844,
+      "sha256": "c2e53f68b6b95bd4d6a441d91f71138c82ba64c66665310b48d0980e1cd79bb3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3158-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9501e8b9329134edf2fa86da-84380919fcb2d0ad.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 381709,
+      "sha256": "84380919fcb2d0ad326ffb324baf89d8e861655075ba17e7e3eb51e88cf621e1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3159.jpg": {
+      "path": "/media-delivery/photos-hd/f995aa951bc9b70b30f0bbec-f2d9e17e6b1cb13f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 371334,
+      "sha256": "f2d9e17e6b1cb13feb396654d9cc97f6a423045158c5d539ac2169e16e215c29"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3160.jpg": {
+      "path": "/media-delivery/photos-hd/8cace1c17a72d90b4793b28d-769d9561589b3afb.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 357703,
+      "sha256": "769d9561589b3afb3b25ab495cd158b8f95aba84b3e611aace88c4e396e93d92"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3162.jpg": {
+      "path": "/media-delivery/photos-hd/6d134cd9b177fcc3f77fbd69-b855031e09d2518c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 231759,
+      "sha256": "b855031e09d2518cab7ec7900b618a1107deae0ee7a508b1c4f3a52e5c8fea28"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3163.jpg": {
+      "path": "/media-delivery/photos-hd/e853c4a4288c50c6eb6bc95e-89d9fab9749f2c5d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 215351,
+      "sha256": "89d9fab9749f2c5dd4a0ff5625d7f9c4d0d6ab8d4b2fffe42108047e765ec030"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3168.jpg": {
+      "path": "/media-delivery/photos-hd/264005a2aad41d70892a3aed-b2fd4c23305413bd.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 380491,
+      "sha256": "b2fd4c23305413bd2c2e13ecd5b431abfbcb46428e5149c205b8fc16259b8cd3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3171-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/1711691c50b1e87d1bc10389-5388009f147c570b.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 472557,
+      "sha256": "5388009f147c570bbb378e7b15d920e5148978e0d6190081accf2f22aa51bf53"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3172-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ea46a6a77c8a320cdd5e066a-a38017ab616c1f1d.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 444157,
+      "sha256": "a38017ab616c1f1d5e35a7d903e9c86ed3cf920f4bd123ac85718ebd8cb7464e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3173.jpg": {
+      "path": "/media-delivery/photos-hd/58c3eadd32a3a126c6d989ed-61ebcf7e3d6e7959.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 274422,
+      "sha256": "61ebcf7e3d6e79596c806adb452d4a6bbfb5a0741228705eb4b591a1ffef60ec"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3174.jpg": {
+      "path": "/media-delivery/photos-hd/9d5c0c655376bc70f40391c6-077ed300503df008.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 530413,
+      "sha256": "077ed300503df0082cc642bbfcc63c208aa86d3668d203837bb0dfa761422247"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3176.jpg": {
+      "path": "/media-delivery/photos-hd/290d617bd80c1e19da824d9a-96a5840350ce6d50.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 518419,
+      "sha256": "96a5840350ce6d501b5020a598206132e4011513bb50f619b9b8007b5e3ca8b6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3177.jpg": {
+      "path": "/media-delivery/photos-hd/1026cb148ce7f7620747cce2-e26e4bec14ec2d18.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 339772,
+      "sha256": "e26e4bec14ec2d1816bd7cc6600d96ec2baff9272bcf2e4b9aa30bc445ad2b73"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3180.jpg": {
+      "path": "/media-delivery/photos-hd/5ef1844873ff92cc783d8399-46d3045a9bbd0d96.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 317835,
+      "sha256": "46d3045a9bbd0d96dba6c53ae8c7d257752551296c00f97766d507fa15753eca"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3183.jpg": {
+      "path": "/media-delivery/photos-hd/0f2e5676dca6bdc2a0f473bd-f473b8d67bd92013.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 385375,
+      "sha256": "f473b8d67bd920133e569b5110ca55a59e155c519becb499cf82047509fdb078"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3185.jpg": {
+      "path": "/media-delivery/photos-hd/959d5402a3866ea21297b64e-d5a60f4de76199af.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 394994,
+      "sha256": "d5a60f4de76199af24c76a133ada4e7ac77dda25a076b149fb26877cdba21783"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3186.jpg": {
+      "path": "/media-delivery/photos-hd/40eb154cfd1e741239a7f962-ec924f2398847b4c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 414102,
+      "sha256": "ec924f2398847b4c3a317af47c02ed54ab355c3a7265ee5954aadb4b2d92959b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3187.jpg": {
+      "path": "/media-delivery/photos-hd/5822f591676630f7b56d9c7f-b416b7c0e32c2b67.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 434910,
+      "sha256": "b416b7c0e32c2b6713abade6ec82ea2147d29ff0c5df73b1ee02538d1b08bc2b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3191.jpg": {
+      "path": "/media-delivery/photos-hd/9f895415b0a739bbcfd83ef7-b4543e99625b260e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 477759,
+      "sha256": "b4543e99625b260e3fece090a667bc45a4e46c75447f1fa3024979ec84c7f6c5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3192.jpg": {
+      "path": "/media-delivery/photos-hd/11d0b596835c4d508647702d-9cc65a378635cb33.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 332947,
+      "sha256": "9cc65a378635cb3369f973e50e50f838f6eec26b3bbbda79c336c534cbe95ebc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3195.jpg": {
+      "path": "/media-delivery/photos-hd/930d66c00a5bddd0794cca68-1538602504ede234.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 583213,
+      "sha256": "1538602504ede234bc948ad96ce62f662862999f57acc23cce67de2ee75948b1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3198.jpg": {
+      "path": "/media-delivery/photos-hd/99d41b747e1b2e7e03d73b65-5ebf59497250f497.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 355879,
+      "sha256": "5ebf59497250f4977b250bcbeab3cd2f555ee09e4b5045bddbf50af47c93cdef"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3201.jpg": {
+      "path": "/media-delivery/photos-hd/c1746da3120309d88a13926b-5c57de0a3486140e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 427004,
+      "sha256": "5c57de0a3486140e21005b8053de32e234b4e3376fc96385c5d85bcb71e37b1f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3202.jpg": {
+      "path": "/media-delivery/photos-hd/085455ca01c4584164b844ae-9d52119588dae3e8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 463456,
+      "sha256": "9d52119588dae3e8f4015b76a63d25aa6026f26de9fe8d611a87517c3f963e48"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3205.jpg": {
+      "path": "/media-delivery/photos-hd/1a781c7a6d262beceababee2-1f46faf84ce7e9d4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 563362,
+      "sha256": "1f46faf84ce7e9d43ea4b4d61731474d72ce3f19dfee0f4547e4f7fb4136245a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3206.jpg": {
+      "path": "/media-delivery/photos-hd/87dd287432ba164ae2e73569-27cc726b035b96c2.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 289141,
+      "sha256": "27cc726b035b96c23cf20d98da658e208ee5db7a6ab9b2dad5b972ae388d0dd6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3209.jpg": {
+      "path": "/media-delivery/photos-hd/2b466a5d1e4a396a7430e296-e7bec77fccfd60bc.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 313230,
+      "sha256": "e7bec77fccfd60bc194d89bc71f2957031d015adcfde5a1a21f8737032bad6da"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3213-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9811043cfc3fb2298137aade-fab2747c042efd22.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 640413,
+      "sha256": "fab2747c042efd22bef20bdf2c2b16043d82b33dbbedfa238e7510bdfb6b4c4a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3214-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/d34a3dcc9450e2dab7bb8f3f-0bfd5df99674faf2.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 414598,
+      "sha256": "0bfd5df99674faf2f456fc21307f0b4b0e5cb22ed3f93ec445fd75a060b66480"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3215-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/f3021b6b69ce3f309c50d2d0-004b2e605bb8088b.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 397603,
+      "sha256": "004b2e605bb8088be8808c366a4600a62f90ffbe23ef981b3e0b928efbba9334"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3216-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6a0a8e05f154d57aa622f3b0-10dbfb95755f71eb.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 409376,
+      "sha256": "10dbfb95755f71eb41440c3b74372db190e0a0d6eae74e5a9b83431c3f802b45"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3217-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e73e81ba1356b642aafcdbc5-535296f0ff362585.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 410031,
+      "sha256": "535296f0ff36258598447356c531eb8110b9015888c689ca0c891f2404ec7837"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3220.jpg": {
+      "path": "/media-delivery/photos-hd/371b570aab9864ebf48dded0-7b8c3af89415c3cb.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 269490,
+      "sha256": "7b8c3af89415c3cb30cb4632454c2a1b2b3fcecc79fd78c9b441fc39c9833ac8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3221.jpg": {
+      "path": "/media-delivery/photos-hd/adb6f6cc73069a774dc4dd5b-a4e2afd891cdb083.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 278104,
+      "sha256": "a4e2afd891cdb083540fd16fbc2ae9fbd8ae9364dc07157446e22a44d38c0ad1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3223.jpg": {
+      "path": "/media-delivery/photos-hd/0b5f70531f0c71dc0cab5435-2497c88594ab81de.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 305485,
+      "sha256": "2497c88594ab81de59438cd29ecf1b732bad8f33c89637af42e50b1ebed2e78e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3224.jpg": {
+      "path": "/media-delivery/photos-hd/459fe5c45ef13e8d1a75c015-dc788747b223a642.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 305800,
+      "sha256": "dc788747b223a64220f676275bd016e7abf9533203baeb16dbee89154d6da692"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3225.jpg": {
+      "path": "/media-delivery/photos-hd/8d42354ede64eb13700abd0f-f79b9bb7308f9b06.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 308359,
+      "sha256": "f79b9bb7308f9b06b85b0c34b5a9bb5f8d49db6984391c90a9950f8f371dcf8e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3226.jpg": {
+      "path": "/media-delivery/photos-hd/576ee3a129f5c517c546f515-f55581e6261045a4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 332270,
+      "sha256": "f55581e6261045a431d8f9e078af320a2e73663f22b1ead29f8c4d2d43ef959d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3232.jpg": {
+      "path": "/media-delivery/photos-hd/9f2740470acf9bdf90536d9a-66e9709769d86449.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 436291,
+      "sha256": "66e9709769d864491910e30fef6b563235b5b3b8865839b3f22ca32fba585be4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3233.jpg": {
+      "path": "/media-delivery/photos-hd/d02fdc310edbe0a1b8cc81f0-206000bae0e583bf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 456058,
+      "sha256": "206000bae0e583bf390c13692a7638e6570fafaf4923c51a9aaceeb9ba4b54ac"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3235.jpg": {
+      "path": "/media-delivery/photos-hd/b7026d1f68b5fe724dd85f15-7ddb92703697f337.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 417706,
+      "sha256": "7ddb92703697f3372859657d0f1a8d444e30fc0dae7e177a561702751eec90c6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3236.jpg": {
+      "path": "/media-delivery/photos-hd/2dcd0bc261b83ffa3e1b486d-6a86487592c9d109.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 391714,
+      "sha256": "6a86487592c9d1095df30e42fa06801505c36374efaccedf483bdfad889f3941"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3237.jpg": {
+      "path": "/media-delivery/photos-hd/568c04b3ec067450f475c0f8-a12f1fe656cb04a1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 385538,
+      "sha256": "a12f1fe656cb04a13ccdb60f8e0328f282d952349edb161961822375a377ec04"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3239.jpg": {
+      "path": "/media-delivery/photos-hd/8736a5838c9abc7e0e7e9c90-d6b2263f1d5019b9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 366988,
+      "sha256": "d6b2263f1d5019b936f39e667d6c0b0b177d484d918fb2c207541b7427744618"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3242.jpg": {
+      "path": "/media-delivery/photos-hd/ba0b155ba7aeeeab52c7f28e-cf1f484f4222c838.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 455569,
+      "sha256": "cf1f484f4222c838e03b0c49394b800cd98d66c41d36cc68bf253e90ae69f7d5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3243.jpg": {
+      "path": "/media-delivery/photos-hd/32e0a8e7ad7cc226aa09890a-42168d0a6509266d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 581294,
+      "sha256": "42168d0a6509266dc5ffdff52c4275e4093a303fac525446f9349017d45758a2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-9/IMG_3247.jpg": {
+      "path": "/media-delivery/photos-hd/0b1dfe5cafc6cda78a74de54-db2c258ea59be10d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 563808,
+      "sha256": "db2c258ea59be10d8853e76db255840d0c7d5ac58433f8afbd02e4cc76f0d44f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4020.jpg": {
+      "path": "/media-delivery/photos-hd/eae64639cc8aae886e34151a-50b7f8feaac9f286.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 404433,
+      "sha256": "50b7f8feaac9f286ea2118821dc8affce5633fad418f1acd5c0b2a60a51e2d0b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4023-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/f0011ebfbe5e6a644ce39cbc-3cee82bc3a0cbd8b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 342907,
+      "sha256": "3cee82bc3a0cbd8bd77edd35981570d07aa6431e28da57553577fc877eae1ec2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4026-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/fd25919da40418e90be4f05b-55c185ca39a2078b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 372805,
+      "sha256": "55c185ca39a2078b137cced03f988cd87532df9ca3557a6f3fadf7713b2b1d57"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4029.jpg": {
+      "path": "/media-delivery/photos-hd/3e38049688c37a5b9643860e-5989e93e44139bc7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 397085,
+      "sha256": "5989e93e44139bc716d6b7d603af575b2c9d18aa5d2be10ee9c7eb0e33218737"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4032.jpg": {
+      "path": "/media-delivery/photos-hd/90f61f359f6c0bf5a79e8351-9d2530634e201b81.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 456879,
+      "sha256": "9d2530634e201b819644971964deffb3c0a2fb83e9e3f61dde8394a386bf06a7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4035.jpg": {
+      "path": "/media-delivery/photos-hd/e0007a8a10527cee43b94e1f-637c126f8c4155b5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 424000,
+      "sha256": "637c126f8c4155b5919582ed77a10ced8b6164e46fbb383ccbb668484ce8352d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4041.jpg": {
+      "path": "/media-delivery/photos-hd/e91f44532de853592f180717-7fbf8e49f50f64f3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 383428,
+      "sha256": "7fbf8e49f50f64f37222d4bf8106680804e5f1da413bc11f17e81728fe47291c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4047.jpg": {
+      "path": "/media-delivery/photos-hd/24d226fa749b70ae29286f73-da25860204b1f2a4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 371412,
+      "sha256": "da25860204b1f2a4bd38d36e6e1457965e44c15dd9d3da347a98dcbc1c1ee654"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4053.jpg": {
+      "path": "/media-delivery/photos-hd/746106d93f3eeb5da713540e-f9c3e3d28279bccd.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 542950,
+      "sha256": "f9c3e3d28279bccd7df78e41c337016120c423925c260e8d0c43e78c7eb46a6a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4056.jpg": {
+      "path": "/media-delivery/photos-hd/84bb413f32cff2514aef5e47-068c9a23e14f20da.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 462824,
+      "sha256": "068c9a23e14f20dae8c6edf43899302dd5305188f0cba88c17f491f63bdbbb8e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4059.jpg": {
+      "path": "/media-delivery/photos-hd/69d9ec4f8cfbcebf798603f9-6ce8720bd725e4b3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 477265,
+      "sha256": "6ce8720bd725e4b314fa99bc80324905e132db9702932ed123e70ce5f352b9ac"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4062.jpg": {
+      "path": "/media-delivery/photos-hd/b0ef86c1abe67d50a80a2bbb-e5c9e26915cc591b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 516953,
+      "sha256": "e5c9e26915cc591bcf4b20bdc31a20c7b3465c2599170150338d66a3e3c5aa06"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4068.jpg": {
+      "path": "/media-delivery/photos-hd/de219e5b83eac2bfb61bd836-41598a59e1203154.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 354976,
+      "sha256": "41598a59e12031548d12130cbd6a26c16cb946ad3324d6992cfafbd0c8957902"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4071.jpg": {
+      "path": "/media-delivery/photos-hd/7b3cf438f66db5190dafccc9-d69c0a3b94a3ae8b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 411261,
+      "sha256": "d69c0a3b94a3ae8b811e6936a7f8479ee1c7e8a260466d0505e21072a44d736f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4077.jpg": {
+      "path": "/media-delivery/photos-hd/2b96b8f713f0c88dfd79de66-aef2cfb876502226.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 636931,
+      "sha256": "aef2cfb876502226a143d451f24013062f7d555c352f57a7f3a6a1e223adc7aa"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4080.jpg": {
+      "path": "/media-delivery/photos-hd/aeb0bf14fa99c87da3364c1c-bfbf34c60310e8f6.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 628342,
+      "sha256": "bfbf34c60310e8f6214b53e6b7bd3d68fbd31cdbe1c245bdbbadb62627bb29d5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4083.jpg": {
+      "path": "/media-delivery/photos-hd/e202a2b84779de9038ad6264-8fb49588d4829512.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 614492,
+      "sha256": "8fb49588d4829512616525a6673d340927fa892e87a2243f78e4ad8984df8daf"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4086.jpg": {
+      "path": "/media-delivery/photos-hd/70e36bafa2d917ffe0e7fff9-c2ae0f42cf2b7471.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 645735,
+      "sha256": "c2ae0f42cf2b74717df3d3f610c776013dad99e4f4b0540f459cd4e510bf2299"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4089.jpg": {
+      "path": "/media-delivery/photos-hd/b089e711272f10defcefc804-a24dcf42c9909766.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 602962,
+      "sha256": "a24dcf42c99097668e57f490a54d69d87044f10e0b50c1dab8a51c8388cd9104"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4092-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/8c9e84275db7769da9312025-d1816617f3a0c878.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 383219,
+      "sha256": "d1816617f3a0c878c72744bb0f50c773338da3e2f198c6b362d8b2161892b9e2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4094-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/0a2a8b1635743784f13d9dcc-a8e26eb646492248.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 495119,
+      "sha256": "a8e26eb64649224840dcf718594b44e1afbec83eb0365763aa3cbe775a8a3bd8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4097-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/60fab26063ff5327d92f481f-731949e71b160b1c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 364801,
+      "sha256": "731949e71b160b1c0a67694d12e8c87e6ea1b3ef03d7bbddbad21cc5e5b73201"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4098.jpg": {
+      "path": "/media-delivery/photos-hd/510ac3658e8d3a87c8fb0c5f-514bffc6e1d7f09a.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 289492,
+      "sha256": "514bffc6e1d7f09a145abbdae792ee837a6562442ca2e87117e563068ab23cfb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4100-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/2038c1129c486b18ed208581-edccbe8108741e0c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 559546,
+      "sha256": "edccbe8108741e0cd8f6326db49e965d821db69f6eedbe0e23990f564134f338"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4101-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/f34c5b6e7bff323040a94eda-b06c3d095a16625c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 359354,
+      "sha256": "b06c3d095a16625c257817b543686b0fa928cb233d1fdb94361b2f0c3800f386"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4102-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/34b00ca2b4116ec33b94e7e6-6cf70ef5d1adcce0.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 357376,
+      "sha256": "6cf70ef5d1adcce0ca48e31e635b2f0eb714cd2129759d6bd00803a968afe81d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4104.jpg": {
+      "path": "/media-delivery/photos-hd/3c14d74f72fabda6d322974f-35bf660eed2eb330.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 263430,
+      "sha256": "35bf660eed2eb33035a982cc614c2d091417d2f95426a3f105049b74dc873dfc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4105.jpg": {
+      "path": "/media-delivery/photos-hd/700f4115c56de83b0d6bdce1-c3fff0353d56f278.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 343136,
+      "sha256": "c3fff0353d56f2780d6d561c4281aadaef27c849f7c25ee99844a43c3df9be5d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4107-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6cb75d2ccdb415f2ef819f0b-686d6b9898ea6067.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 396547,
+      "sha256": "686d6b9898ea6067e0621288e07a442b19c83eea8082df3ce07ebe3ccc015f0e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4109-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/44d53112178de51e3c9362f3-c6b44012514b37e2.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 382789,
+      "sha256": "c6b44012514b37e2e2be01784e273ff38976dec66daf0781d4af13f182e4a8b2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4110-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9e221816f3c0199626f4b902-f777b793fb4bd0fe.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 355727,
+      "sha256": "f777b793fb4bd0fe3ac4d903ae5eedeb2dfe77d6476254dd3ba349ccf4dbde74"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4111-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6c186a89fae2764e717f7eae-900690963f7226ca.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 361076,
+      "sha256": "900690963f7226ca14b5d34274535d8cb891da18ca0a7d77386edbc200875823"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4112-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/304301143836ffc9ba5c8fb1-2cb892bc1aa3057e.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 384442,
+      "sha256": "2cb892bc1aa3057e191c447c206a4fc9194089a19468c1b5b60d181cab94b261"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4113-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6e353dcefeeb81d952d9dd6b-ce763cfbd6a84073.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 453631,
+      "sha256": "ce763cfbd6a840735d20600f829381ceb886fde40b6db6664700a51c4352b58d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4114-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6bbbfb7423706955350221cb-045f4695e01e5460.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 385153,
+      "sha256": "045f4695e01e54605bb54b6ef4af06de31e42d4c812265726e51df31693a3021"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4115.jpg": {
+      "path": "/media-delivery/photos-hd/86322d7cf4d68cf4b2cf13c0-9667f2273cc1bcb7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 215300,
+      "sha256": "9667f2273cc1bcb73a37e9910c3db4fc137ed1f87afd7d99a251d5a605706a17"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4116-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/96d8c3815e110fb40bab5b57-6a1af7ca45cadfd4.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 418801,
+      "sha256": "6a1af7ca45cadfd4b3b3e8400ba6b8b1542fa51141da1d8c6e90fea71855e4aa"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4118-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3033ec8311b5e11426e92ead-9f11be0efba5b41c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 467066,
+      "sha256": "9f11be0efba5b41c55b562da1c133496f0808a7e66863ed713cf081834b2a09f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4119-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/fb975cceec84a0a27542e8ec-052edfec95255e76.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 542112,
+      "sha256": "052edfec95255e76e625e6e2a64e8fbbe9f7ef8396e0041f9d759ee495d5053a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4120-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/672decf67bcddce0aeab07d8-0973a7cce41fafda.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 430728,
+      "sha256": "0973a7cce41fafdae2a5700a24ed04b4da555dc30b7f36dd1c8bc7223151dade"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4121-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4d1bcb2022fd04323f92cc7e-aad91f455b4b81ff.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 502939,
+      "sha256": "aad91f455b4b81ff7402d9961c75526dc636daa93babfe7e6ac812bc7dd40bb1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4122-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/2ffcba3aaff86ca02d93c687-328e211942b93fd0.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 541108,
+      "sha256": "328e211942b93fd011f3769065ba4a4b0c1b307919d5c7638a4ee965ec9d3f18"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4123-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9fb02d832142c8cb87f3f43a-a53cff7450c6f19d.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 536013,
+      "sha256": "a53cff7450c6f19d0ba4cb1c3b46ec7bed4cc0b2e3c0f2539b888d208a67053c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4124-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/88fd850f6dbfac0a7de06c26-82d60bf30ae9465a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 542048,
+      "sha256": "82d60bf30ae9465a5a2b218fe4fba5054378dd5312c0367681e3d101a18b75a3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4125-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/0bc901c3909b961e3d75c376-65f16230e2df30dd.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 459852,
+      "sha256": "65f16230e2df30dd30fd5db19780830ad1550a073bd8d4d59b7be4c33f63bf7c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4128-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/86ebb5e6a7b21d00a8d4cc5f-e02653ef6519a7c9.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 544437,
+      "sha256": "e02653ef6519a7c960de38374bd50a3e2b0b5431c75961e60b1b1ba80faaeee6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-6/IMG_4129-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3c28f87270f7cd64354a50a9-256501cc31ab6a09.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 545268,
+      "sha256": "256501cc31ab6a09de44d1ff4ea4a54cd4d52c5c6ca31e69550641c16c462cd9"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3335.jpg": {
+      "path": "/media-delivery/photos-hd/49e1cf8b6427fb1f76e2ed20-97097d4287549c90.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 547193,
+      "sha256": "97097d4287549c906819671e07b90bc01f669adbd726f5f3d672e74bf16257a4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3340-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/74158bac14bd7b52337503a9-464bf5ec7b81d115.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 417741,
+      "sha256": "464bf5ec7b81d115be3e1118e96cb1c4d4f8437e8e46d0e90c08ee8a3691e0d3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3349.jpg": {
+      "path": "/media-delivery/photos-hd/18395633c67876653fa792b8-2b02ba4246d8df69.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 480176,
+      "sha256": "2b02ba4246d8df693782d0d34d2ae5ff4432c2e5cb7e00ea880d78e47941dc21"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3358.jpg": {
+      "path": "/media-delivery/photos-hd/3f679a806975b47f564b5c79-fe0a0cabc2f8e9a1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 416105,
+      "sha256": "fe0a0cabc2f8e9a1ce375e1cd64346cbf5f21c4de788f42724b6ad86ce7e6d8e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3364.jpg": {
+      "path": "/media-delivery/photos-hd/aecb387252579292288dbd42-7a06c99418f15e38.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 513073,
+      "sha256": "7a06c99418f15e3878a205ef49f85372bfb6045b319e8d46f433653d1d5de5eb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3370-potrait.png": {
+      "path": "/media-delivery/photos-hd/cee1b4d5a2a2583cd4be65c4-2810bd1267ba574d.webp",
+      "width": 1280,
+      "height": 1920,
+      "bytes": 353440,
+      "sha256": "2810bd1267ba574da271d6188c5f6e7fccb69b9827728c1df5423ba5ba123349"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3376.jpg": {
+      "path": "/media-delivery/photos-hd/36f5f391fee629d677a93df2-61a74b4f91c62686.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 508113,
+      "sha256": "61a74b4f91c62686495eb8f65853896a963b4d99baf1d5244f6af0ba96c3427a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3382.jpg": {
+      "path": "/media-delivery/photos-hd/1ab593c18dc7ab2f27bf8f0f-e95a1f25ad7b6d39.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 485395,
+      "sha256": "e95a1f25ad7b6d39ece77e81dd8a5986e3782d0c530c9b245b9c011f438d36bf"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3388.jpg": {
+      "path": "/media-delivery/photos-hd/0154c6c5e6a36f285d561fd7-50c139ed029e63c5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 531654,
+      "sha256": "50c139ed029e63c57d4843998b6513b3ce1f3bf97a093c1cdd9b6edf85bedc10"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3391.jpg": {
+      "path": "/media-delivery/photos-hd/b3e6ea259958ac6cbceec622-656c83c4db449ef8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 509148,
+      "sha256": "656c83c4db449ef8592e4c1f3dc40cdb1a99302d9e3485a000ce053eaa533fbf"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3397.jpg": {
+      "path": "/media-delivery/photos-hd/b90d816b1dde8737671b6a1c-c2baf4e8b4544a23.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 563488,
+      "sha256": "c2baf4e8b4544a233aee3bc8661e1aa4d8526a3fc4735fa3ebf878be7ce0ddcc"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3400.jpg": {
+      "path": "/media-delivery/photos-hd/64f752bebe67d2bd4faf0090-2fd8340abe4a3014.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 474650,
+      "sha256": "2fd8340abe4a301437847f98501c69767723dca191282389103b2a9400921329"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3406-HDR.jpg": {
+      "path": "/media-delivery/photos-hd/54c8010f22e7a088786d5a31-e5f2285fd3585806.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 371805,
+      "sha256": "e5f2285fd3585806d3575627607680582cf72b9943c4a94df7f9905fdd084731"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3412.jpg": {
+      "path": "/media-delivery/photos-hd/410c1e659757cac7913ffb37-8f9daa77c63531cf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 418465,
+      "sha256": "8f9daa77c63531cfb871bd04e4f1d44f162c13a4885f8c05bab18cbbf5c5cc0b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3415.jpg": {
+      "path": "/media-delivery/photos-hd/3249e814f84bc0545d1ab87e-64d994cbd9355e7f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 548900,
+      "sha256": "64d994cbd9355e7f4e1003a3bcb1847393c967af25a03d45b2c84ad6ce6e1483"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3421.jpg": {
+      "path": "/media-delivery/photos-hd/35d85735d08ac21becf78ec3-f1747f4da5b654b7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 533094,
+      "sha256": "f1747f4da5b654b7a599cd7adde6f323d1767022f2cb3b37fd60c3d1e2e2c262"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3427.jpg": {
+      "path": "/media-delivery/photos-hd/7189b38b9ab130986cb8d6e7-bd4aaa8a4c63a235.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 506753,
+      "sha256": "bd4aaa8a4c63a23509f2085ff3cc1d41daebce4e150ce6ae237f4ea61cf95c16"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3433.jpg": {
+      "path": "/media-delivery/photos-hd/927782fe27f9b820cecb24d1-167522d5cd382513.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 500454,
+      "sha256": "167522d5cd382513816038e3056aae2c4faf8c40811d119c6773d00b098ef81e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3436.jpg": {
+      "path": "/media-delivery/photos-hd/58716b97e2012ae8bd8e80b3-fd11ad5823b2b39a.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 460840,
+      "sha256": "fd11ad5823b2b39a9bbcd6c1fbf0c0de49723482367b2baaf6e9bdcb9f54f8e1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3439.jpg": {
+      "path": "/media-delivery/photos-hd/fc52ebf17a0d2072b82c3d4a-38199b65a55cc04b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 463978,
+      "sha256": "38199b65a55cc04b708c52ded22bacf16c2d3733599f6606add60b9f0918675e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3466-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/bda3be98eb4a762bc2892395-1a09a3129451f796.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 876830,
+      "sha256": "1a09a3129451f796d9f74eea9ac24942242fe7ded0f169e4579fb37fcab172a2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3467-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c4fb63fb38aea42103cd5dcd-d86fbceeff2151fb.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 841935,
+      "sha256": "d86fbceeff2151fb0276c5ad5ce0c96189aa2cc1b7de033fee127dfd4f456cd7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3468-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/92bfa1a55c03d8453e1a25e1-d98215fd053be4e1.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 1196542,
+      "sha256": "d98215fd053be4e1df8caae76b122e90d3769aa14c3a894b06fadabea078fab0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3471-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/d7c2874740c7c65e4cb677c7-79f6282a3b63d232.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 881474,
+      "sha256": "79f6282a3b63d232c7fc8ea219f4fd2d56bc3634fc3124c1bc29099d3a6b1e56"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3472-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/49549db89b5bad7af141c13a-a672e868e7e59596.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 880833,
+      "sha256": "a672e868e7e595962424d756f84bcf80e414210df9ee6588530084b7e1cd5cfb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3474-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c6ee0ceb5802f3ed31ad1f66-fe94c70135f889ec.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 870932,
+      "sha256": "fe94c70135f889ec732fd62927affbd717492f336c2a66700413c601887f650e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3475-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/cd2c624a25a35f6ab3f01876-b59e2987fbfdc485.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 694480,
+      "sha256": "b59e2987fbfdc485306c171ca6090aabc56e0883b770f0d4ce1984c6db78790c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3476-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3c1dac11590aa5646b3c856d-8bf15a291072ef06.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 750722,
+      "sha256": "8bf15a291072ef067fd4d593c0273fd2faa950c35aa0cd3fe9451cb37768574d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3478-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/b516f97b34b01a4896284a65-4a5f2be5c2df232d.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 762037,
+      "sha256": "4a5f2be5c2df232ddf1cd2079c49dbbe3eab57e349ef07d2a68ee74385672a66"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3481-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/b7366610433cd5243d5182e5-784cc89e133b0896.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 748069,
+      "sha256": "784cc89e133b08968369907193f857725ed8230dd777215e47c3a953ed99507c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3482-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/fc1969c090a167216c10f2b3-25273dc300d4a670.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 662500,
+      "sha256": "25273dc300d4a670e7684ea714741d5586ec55f9369453c1f8812c2861e92f17"
+    },
+    "https://nyotasprings.com/wp-content/uploads/2026/09/IMG_3483-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c9826e592e3a1532908fdbe3-678e2b5c13930b0e.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 798032,
+      "sha256": "678e2b5c13930b0ee083103af02b57f5f8685c71bfcbabdf13330d0caf77ea26"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3485-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/183fabf7a67732f65c4aeaf2-094fb52369c07e3b.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 637506,
+      "sha256": "094fb52369c07e3b68afd36b8d86f5c058bd865a378f906ddd59a5a543c085b0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3487-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6d83b549297d6fbc480161ab-95c063e1ea406c64.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 634866,
+      "sha256": "95c063e1ea406c64da28ca822c9adc2ae8710647f5042d267227403954eb4bec"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3489-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ec455babb14d06d15b1b6a2d-a63821c91eb58972.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 696806,
+      "sha256": "a63821c91eb58972b79d32452bfbf675c0f9c1860e7d245b81a2aab93bc72dfb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3490-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/b8d79e20f6a2070f0064b4a5-abe7258edd493fad.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 617072,
+      "sha256": "abe7258edd493fadd7fcb594ad344ff6204c261c8243ea899d971b18b9ad2171"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3493.jpg": {
+      "path": "/media-delivery/photos-hd/53b0f8103d5336f72b7c0381-7bd179647360b289.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 446945,
+      "sha256": "7bd179647360b289a90fdffe105fd0eb0db0a6854fbde919caf90d339f2773f3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3494.jpg": {
+      "path": "/media-delivery/photos-hd/08b9a4090af037c4582616d0-97cc167c8ee3219a.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 694386,
+      "sha256": "97cc167c8ee3219abfd8fa6e40ab2a2d65c62fbfb93454c107dd3c7631c51f38"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3495-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/7f09db2f43c36419281beaf8-e6921cfaf539ff37.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 1120772,
+      "sha256": "e6921cfaf539ff37ac713cfa10b336e58e84d3659b50e6868611aee0f7e15585"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3496-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e35e069fae482f029187c1ee-90af803ad5adcd81.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 777909,
+      "sha256": "90af803ad5adcd81ac45abb1cbe557a318f1ca2e1987591cfd6d76ee36a89836"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3497-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/0542170000fceb8818ff017d-e378269148e2c6dc.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 631101,
+      "sha256": "e378269148e2c6dc0cf3f9ff1f2b8f0bdc3da2a74b7f384e9b5fe5a480fea857"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3498-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/5f5112f7d72d38129aec4662-0ffc332f91c5628a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 487392,
+      "sha256": "0ffc332f91c5628aa8fb2044a459319a0e66bf8e178d41757dce3a7e87e2ef67"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3499-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/cfade87dcf3ee4bcfbc5d56e-6dea55b1e31cc3fa.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 482290,
+      "sha256": "6dea55b1e31cc3faa3889935bc36ee13254cf09f71c62b309c950b3b1c6ffbab"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3500-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4036bb3fa5d714736cdb081e-999e62dbde866bc0.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 443772,
+      "sha256": "999e62dbde866bc085ce7f0a2eca79e02253ea0750abcfa2a4f62a6b68e1cd6e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3502.jpg": {
+      "path": "/media-delivery/photos-hd/99a15eb9181ef52154ea4634-7fde8d7bf095836c.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 884476,
+      "sha256": "7fde8d7bf095836c2e7124da31d1b3e0d24f6fb27a0f55cf84d2f0b5449cf86a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3503.jpg": {
+      "path": "/media-delivery/photos-hd/ab3a943059079d967d23a789-f1a5cec05bcb03fc.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 909456,
+      "sha256": "f1a5cec05bcb03fc22178a0c08b67a564fa1fb24a79423f670cf61ba5ca4f94a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-5/IMG_3509.jpg": {
+      "path": "/media-delivery/photos-hd/fb8361485f80eb60356d27ab-de2fe368ba18e2e7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 774912,
+      "sha256": "de2fe368ba18e2e74f0727db7ea12a696270cbac22c565ac7bc7ea07b690b47a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3791.jpg": {
+      "path": "/media-delivery/photos-hd/647ad88f8f7c5416bd04f74f-4cf3265e034151a9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 502209,
+      "sha256": "4cf3265e034151a93f0c40790d113c1a298c5e332e5cd17800e1ebe86b913559"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3794-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/70fd5fc2f5f0af4cd7b26945-f9df8dea2d15bb2a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 538951,
+      "sha256": "f9df8dea2d15bb2a592f8262cf82896241eac6bce7ad7e3d682a1839af4385c0"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3795-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/d7ad7e5ea80dc60a173eff40-d872b74f400f3b06.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 527915,
+      "sha256": "d872b74f400f3b066f8084e2cb4f302378079683480d97103aedacdf77590eeb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3797.jpg": {
+      "path": "/media-delivery/photos-hd/ed77c97bf5f1070f657c22c6-6b3a580d4abc08fe.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 380412,
+      "sha256": "6b3a580d4abc08fefebf7d551f948071b0b7ebb572ffa1de7230250797a6c6f8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3800.jpg": {
+      "path": "/media-delivery/photos-hd/ed5e7ef8741ef3000d74dccf-22dc4efba13e97cf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 506586,
+      "sha256": "22dc4efba13e97cfc487f4d7602be5ee0af29d3f140d02f6080b07b11a79dd5c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3804.jpg": {
+      "path": "/media-delivery/photos-hd/abc9ce5ae528ccdb1e51fe5c-e5d4912a5a92dbe4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 461788,
+      "sha256": "e5d4912a5a92dbe48c3a32a10f31a7217bc8bf56b1ddc0d440ad0ba743dbc229"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3806.jpg": {
+      "path": "/media-delivery/photos-hd/263e24bed5bed19f1baa0dd9-cd923e45f8e0070e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 416367,
+      "sha256": "cd923e45f8e0070ec6e2148acfbfe925264a06bd5801b880bb02fd7aeb5c4ebd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3807.jpg": {
+      "path": "/media-delivery/photos-hd/94ec9ac2b5fdc51e22e7f929-6f46c211db65764b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 437760,
+      "sha256": "6f46c211db65764b4de77daa8dd1f76d3c05784b2c0344aff3449946eabd031b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3808.jpg": {
+      "path": "/media-delivery/photos-hd/acb60324f29b11e0e08e6a45-c4012f7fcae61246.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 496207,
+      "sha256": "c4012f7fcae6124642f836da2c2d0b012ae56a9704c2f1795561428bd1a40e72"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3811-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/dd2a9b5557b0f8217a7cb8f8-0c42cebd4aeb5afa.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 503391,
+      "sha256": "0c42cebd4aeb5afa1da5f98be5a8f54e12a5c6f6401be76668a290c30c79c958"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3813-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/dd1804a8e544edfdf4c79c98-2b74a502e05278c5.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 525418,
+      "sha256": "2b74a502e05278c55b0ebe3c7c455433c1bccb9df81d066fb87c306fd5444c63"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3814.jpg": {
+      "path": "/media-delivery/photos-hd/db89a03f8771529e9c4b3149-eeb4d823046e044d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 434767,
+      "sha256": "eeb4d823046e044d3c943158d24d9cd9489147b039b27917c48d0fccc21cbc79"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3820.jpg": {
+      "path": "/media-delivery/photos-hd/73ef5ad62ccb3f798162c14c-2f25b93da459e559.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 934659,
+      "sha256": "2f25b93da459e559522764d78f5a8bc0496b75bd6be8bfb2ca4bf711e691dcf1"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3822.jpg": {
+      "path": "/media-delivery/photos-hd/38e477566e049241e99a7d78-4264d617cb983979.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 919529,
+      "sha256": "4264d617cb983979578bac21bb50f7fd1366ed2e9c828a2cd2999e5213ec89ac"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3826.jpg": {
+      "path": "/media-delivery/photos-hd/b406a491e62c3ad99629c6a0-ad0d617b703653ea.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 986491,
+      "sha256": "ad0d617b703653ea77935c9087d0b09587a178f7b580057fce0cb47bcf5c8091"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3830.jpg": {
+      "path": "/media-delivery/photos-hd/1a4c3c21a454762479962934-6c85d778ed12c7a4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 668029,
+      "sha256": "6c85d778ed12c7a4e687a099e7bad1804877727f3b0d9e07b2fd53042ef6c2e4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3832.jpg": {
+      "path": "/media-delivery/photos-hd/c3bd885b097ac119124eac74-2b6cb93161c09850.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 830772,
+      "sha256": "2b6cb93161c098507f4019ff468c87bdfb2fc7bc381ba45f7c094274580c5986"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3833.jpg": {
+      "path": "/media-delivery/photos-hd/1234e375ffa0967df793da6a-4de1d033178b0116.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 885412,
+      "sha256": "4de1d033178b01169d9d1b40c4d87e7ef61ffb6fef47b4cf4f44410269cf9cf4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3836-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/1b9145707e85622bb12edec5-af8a9219476868cf.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 900251,
+      "sha256": "af8a9219476868cfb927a8d7557706740b56fa548188382ac48f591816a1af15"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3837-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ca4adbd021563aa332226d0c-8a590f5daca587d4.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 749594,
+      "sha256": "8a590f5daca587d4cb6ce8a9fb29f95bd97832cb1f0cb1acb0d2c449982f9c43"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3838.jpg": {
+      "path": "/media-delivery/photos-hd/b64b32607cde1c427a7c993d-35f64c4622a9befd.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 725081,
+      "sha256": "35f64c4622a9befd2edc3e6fcf75cdca5d58ff20dd12cf998716093970712c02"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3839.jpg": {
+      "path": "/media-delivery/photos-hd/dc6117291e2cad3b20dc1e9f-946ed2a81bde2d38.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 703595,
+      "sha256": "946ed2a81bde2d38077bfc1d36ce6b51bbb8a0146f87e4ab8669f27a5762193c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3840.jpg": {
+      "path": "/media-delivery/photos-hd/e1ee6be5f824db446d3ab3ba-eaf27f15c6c318e4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 828539,
+      "sha256": "eaf27f15c6c318e4858a92084343a6bdfdc04b4aa5aac00e5f1cb68abf2a4095"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3842.jpg": {
+      "path": "/media-delivery/photos-hd/f9a2f9d56de279601c9b8c5a-5c855ac1db11c2cd.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 665284,
+      "sha256": "5c855ac1db11c2cd51fc388361fdf16979920fe9e15d19436bd8598f1d1167cb"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3846.jpg": {
+      "path": "/media-delivery/photos-hd/cc68a29c7e662df185fa5e4a-ab8c89ec9640315a.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 672779,
+      "sha256": "ab8c89ec9640315a95a393c05abd37bcbd8dfe15010e07a799571b41610972d6"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3849.jpg": {
+      "path": "/media-delivery/photos-hd/731357fd51773caf5e4db843-2d1fa5b08eb31fd0.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 596876,
+      "sha256": "2d1fa5b08eb31fd0d85782fddb8a2be41dfc1fbc6b8dee2f6f5bab563e198edf"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3860.jpg": {
+      "path": "/media-delivery/photos-hd/a09c66dd0679545d5bb4d9d0-4d40de9281228f52.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 580837,
+      "sha256": "4d40de9281228f525d1e66fb861c8590f50be5e659a598d0bafebef5e9a375f9"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3864.jpg": {
+      "path": "/media-delivery/photos-hd/b9038209581ff9f139301313-d3d3a7259c14c43b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 641995,
+      "sha256": "d3d3a7259c14c43b4f17966e7d2a5bef2bef6519da620e95bb52b2859c721c60"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3865.jpg": {
+      "path": "/media-delivery/photos-hd/a8dc5dd56fc45d8e96ed6d11-9073b9b00a1e0023.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 637658,
+      "sha256": "9073b9b00a1e0023231a830f08059d08a835ebd7bfba2222798384d607e08f2e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3867.jpg": {
+      "path": "/media-delivery/photos-hd/ceb9c6c5d28fbcd7a402d39a-2866fba42a0cc428.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 713143,
+      "sha256": "2866fba42a0cc428b485f9f89add1695455f126c5d7d56741cd302df7c9f470d"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3873.jpg": {
+      "path": "/media-delivery/photos-hd/050202a079e44cec39bb999a-9a4dd5b291332bb2.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 783290,
+      "sha256": "9a4dd5b291332bb21e71c5b29ce67026e7d628b757fadb70c573c09d34003d9e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3874.jpg": {
+      "path": "/media-delivery/photos-hd/19658a077d9fc7e6915f8f4a-345f3adfac47ec52.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 941959,
+      "sha256": "345f3adfac47ec52b410d595ee0f0989b8ee4d5faa11c18a895e9e059b7cb5cd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3876.jpg": {
+      "path": "/media-delivery/photos-hd/e0860d03bd310dcc3d822ac1-de490ea25710d66e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 699896,
+      "sha256": "de490ea25710d66e1958f44a594f1c9f2718d71fde2aae0e42480f6c9e0f041c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3880.jpg": {
+      "path": "/media-delivery/photos-hd/1dad6088818d382f8179c7dd-59818667a2cd39dc.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 260002,
+      "sha256": "59818667a2cd39dcf536931685a682c93211b818b39f89132a57a79648cb3291"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3881-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9666a4298f39b7630e183e4c-1d18e2f9e78999cb.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 515499,
+      "sha256": "1d18e2f9e78999cb0a2c88a5f9335bc3a26762f64b4a18a18f116b3ee7368662"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3882.jpg": {
+      "path": "/media-delivery/photos-hd/fd6c886bbd1ff0985298dfdf-4e29e2f5733c53d7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 544259,
+      "sha256": "4e29e2f5733c53d7828d6531facf5844b88863796e7cc8060c9f5e6d8296dc33"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3884.jpg": {
+      "path": "/media-delivery/photos-hd/f1e5e2dcaac46739ceecafd7-748c9ac052ec25e4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 605183,
+      "sha256": "748c9ac052ec25e4a4fac63da00af1366dae552ddb981858998e32d961b22536"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3885.jpg": {
+      "path": "/media-delivery/photos-hd/ac63473e74916782882ef59f-19a07d4614ce12b4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 574686,
+      "sha256": "19a07d4614ce12b4e254d01ac49c5998aece2b5163ef2228a3d0383f74924f9a"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3886-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4d85361eb14bf0026096a857-812084dcdeb1ae34.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 602870,
+      "sha256": "812084dcdeb1ae34f32a896bd35d9776d61cd7705d24ea3b3b65900ff3dffa42"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3888-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e728f59c33ce12e258326b40-86dbe2e87cfcce48.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 315718,
+      "sha256": "86dbe2e87cfcce48159376f92ed36b6cbd9936871d008c74bf1161ca5672fd64"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3889-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/5719b383f9943eed53841921-d4775a4a0c9d2701.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 523373,
+      "sha256": "d4775a4a0c9d2701c7e97dc11154e5107b07832cc9d562a412e72527cb212a04"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3890-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/467ce717040f95be52c56cb7-eb1b6b507075a11b.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 662822,
+      "sha256": "eb1b6b507075a11b76911d17c29f90da41875ab47b8e614748d1542c22a24be5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3891.jpg": {
+      "path": "/media-delivery/photos-hd/6b7ae09c80783409107b9758-9b6bf6adce8fda1b.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 378409,
+      "sha256": "9b6bf6adce8fda1be49c26a8eca5a25f610f1f49bd17453ddc10db629893f0f8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3892.jpg": {
+      "path": "/media-delivery/photos-hd/e23e04d32702150f6e0f04bb-032c15b93510067f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 460261,
+      "sha256": "032c15b93510067f515eb963c1ea9b170825fd62a2a9473241981f22d165afb8"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3894-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/688274332336809fe43ac8b8-9c603c33bd6f54f8.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 374993,
+      "sha256": "9c603c33bd6f54f81f4705e9499f741cd0184ef41d72a678582306d534bf23f5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3896-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/72fc1c9f28d8e632d437a250-f9a7127ce51b81da.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 385811,
+      "sha256": "f9a7127ce51b81da6f660a33e07f7645254af74115917512a98defd637c5af58"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3897.jpg": {
+      "path": "/media-delivery/photos-hd/1a605b43460c75f004eac27a-b15f7b3272eda304.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 299550,
+      "sha256": "b15f7b3272eda3046fe3160d886daa1f257df8939c9593195f4fe0889dec4711"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3898.jpg": {
+      "path": "/media-delivery/photos-hd/66efa136c48320a86c59d03d-6d6d5460a0c9b1d2.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 314170,
+      "sha256": "6d6d5460a0c9b1d29c48885cb00305f10dc63443e50bdc76fd076fd5734444b5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3899.jpg": {
+      "path": "/media-delivery/photos-hd/703900d3511192471bea96b2-2c4df5d4d107c83f.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 669636,
+      "sha256": "2c4df5d4d107c83f2e2c441bbfb7e45a3d46e750ecf11c419fadae5cacfbb9e2"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3900.jpg": {
+      "path": "/media-delivery/photos-hd/424ef33521605f6fe17ba4ad-5dac553d529f0bcf.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 757229,
+      "sha256": "5dac553d529f0bcf3af2913d21ac2f3fb250dbc493d4405cadc41f4fc81d2a44"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3904.jpg": {
+      "path": "/media-delivery/photos-hd/0c5b54dba99c7436fe674b9a-1fa91bf22c4dcee0.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 625610,
+      "sha256": "1fa91bf22c4dcee043aac03fb3e9db56ce500f3a719d6c60025cbbe17c5011e9"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3910-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/bcc6ca7e60e23b1fbf42e8e8-8fb33eec3a212052.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 373882,
+      "sha256": "8fb33eec3a21205278c4b8e19aca31f37bb688e26bb052933d4061d04cbaac18"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3913-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e029a06e452d1493dc0d86c7-0ca7b0a5257f1bea.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 612104,
+      "sha256": "0ca7b0a5257f1bea8541f38db0995703b2ed557121ad7ca4bf8be1175e546d12"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3919.jpg": {
+      "path": "/media-delivery/photos-hd/c28bc02e08c848e9004fb762-4b0cb96383a45028.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 406309,
+      "sha256": "4b0cb96383a450287bf71a729944fc3fe7102778cdb5c5f8a1dabc60cceee18b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3923-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/3d15fb33e47c4656636ea6e7-fc6f022ebe4ed854.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 1048283,
+      "sha256": "fc6f022ebe4ed854614b99b9db6b18bc3f02ceaf7bedc41a0ab32c9b4482d802"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3924-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/99633abe3e74382ceadd6899-74bf8106019fb988.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 520195,
+      "sha256": "74bf8106019fb9880557149f70b5dcfe97fb9bfc33269b077e2f2cec60f7afc5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3925-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4c415e11b450fc68a1d0307f-2f0a2b701670381d.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 544748,
+      "sha256": "2f0a2b701670381dbff687ddc998388aac85b7e0d975deb8282185a2bf7b79c4"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3928.jpg": {
+      "path": "/media-delivery/photos-hd/c71d6eaf9dada85561253d23-ea202ca7e4e04f8e.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 317012,
+      "sha256": "ea202ca7e4e04f8e2204c47d39fe71c2bd3922374e28762858ec1c98a8f6b8f3"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3930-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/ec897f741ac25deb3c686e65-514240b27e20521a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 512813,
+      "sha256": "514240b27e20521a8152363741d5202266b9e9b990ab495fa7ee03f6b651b2b7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3931-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c190ac11374968037567d549-5a2c01d0263ae715.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 509086,
+      "sha256": "5a2c01d0263ae715f3b7bafeecd8ee5cc1051e2e7b0d786c878abb83c1792386"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3933.jpg": {
+      "path": "/media-delivery/photos-hd/3d5552a7ef706498838cbb2e-178b0700759e7b99.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 412253,
+      "sha256": "178b0700759e7b99137b9a5b33825533283f8f43badd4da360dd05ad1ea88737"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3934.jpg": {
+      "path": "/media-delivery/photos-hd/a7f8241f99f9a4052130b417-2248c5c031b99f0d.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 345198,
+      "sha256": "2248c5c031b99f0d1aa0f7c7af3e26fa8ca9078243a60dba1daee290dbfebcbd"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3940.jpg": {
+      "path": "/media-delivery/photos-hd/eac5bf99fdeae0caf16eeccc-d44dbc27a8bd1cc9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 373300,
+      "sha256": "d44dbc27a8bd1cc96840806a035d8b19509106c7f04946933adfdbdab0f2598c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3941-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/cc3a3dde98d3adacccabeabd-2d978553bd1ae78a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 536237,
+      "sha256": "2d978553bd1ae78a96051dd37a0db9afe0d7c792fc651446cea6cc1e362a1785"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3944-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4f70240301e43d4ba65f842e-0c14814d3e5a294d.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 531069,
+      "sha256": "0c14814d3e5a294d94ebe1c8ac20802be25339365536372d95656def0b2e65a7"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3945-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e7cf00c7c7db76cae28b7a7b-88b80f4547fa1037.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 403246,
+      "sha256": "88b80f4547fa103777de0c2218097f4bbf764acddba4c04753458ea6c7806b9e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3946-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/22f00601e58949ed26214409-6fd5497fb0f3c6aa.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 482339,
+      "sha256": "6fd5497fb0f3c6aab2b5f17fd29bec360e0b3191feec76ab74e97f118634efe9"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3947-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/18f6c997cf5b7a748d75f9eb-9f6649ebd6e2ed6c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 340288,
+      "sha256": "9f6649ebd6e2ed6c51765a9159818cfd1d3679660b299742e4df1e9c1c54e842"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3948-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/e52607e30df00a5524f20118-b83e451808f5acbc.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 272500,
+      "sha256": "b83e451808f5acbc040740d3edd66e9041f8e31324132079e79246587e9e0305"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3949-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/0cc46a3b8d4d2ef43f5de60a-518c1518b653aa51.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 239468,
+      "sha256": "518c1518b653aa51db740ef73866803d67bd3005f2d5771662cb8df62f7fcd4b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3951-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/9a10cd6cd23aacff5c96828d-19415059f0124bd1.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 289447,
+      "sha256": "19415059f0124bd1344e9b11938e8cd487fcbac4515370c9c039e6fa5ca31962"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3953.jpg": {
+      "path": "/media-delivery/photos-hd/9549877004b3bbc6d9b7c936-80c9462c27c802c8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 308952,
+      "sha256": "80c9462c27c802c857a90a531b410927e6c771e1494395f5e330d6d39fbc6950"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3954.jpg": {
+      "path": "/media-delivery/photos-hd/212fcc725360a8456e67ea5d-29ed73888bcdb9d6.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 294782,
+      "sha256": "29ed73888bcdb9d69ccc89224ee654b08ffe400dc8f375483f80ac620742bf2f"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3955-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/c0679cdccd247477514b40d0-a720f0da7c4f9b96.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 444249,
+      "sha256": "a720f0da7c4f9b96894a980abab9d0321e4a4a639df945816724c0c9eb1a9c15"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3957-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/bd1a2e82952b02462f123d17-5dfab27f3c59acde.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 557780,
+      "sha256": "5dfab27f3c59acdeded2d29edbd709f12a376672973a5d45e3a086d2a7d88913"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3958-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/8955b7d82308922ce31bfc83-e75aa99bb28a74b2.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 556108,
+      "sha256": "e75aa99bb28a74b2198b6fd915cf6c6fae92fb932531eb697ad6577783184a71"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3959-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/30297bfee702ab65fd959f53-2e9ccb3ee8586967.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 434283,
+      "sha256": "2e9ccb3ee858696746bcd13e18b4c0806ccfcf836d3f996099c0dc9a38903de5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3960-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/4fdac5e8d8ae22d63868f11f-1645f917fadf4c09.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 429867,
+      "sha256": "1645f917fadf4c09285e65ff0a722d4c818d7c3e00fa5d7dde6f68598dded01c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3962-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/1f47de57b712292aa396e545-6c8db5d9abf8fb6a.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 278921,
+      "sha256": "6c8db5d9abf8fb6af4841043180dbbaee5259689e0b2597d9d82bcbbf2a6317e"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3963-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/af8881b46b763d50e81cb5ef-7bbcf9ff46b92575.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 301215,
+      "sha256": "7bbcf9ff46b925759a92d35f25126ce429a745b30e64a3691a34ab87048b8a1c"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3964-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/f478b236863b095e7856685f-f5758051a7a4ffb4.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 222289,
+      "sha256": "f5758051a7a4ffb4e98acd73f2dbb6faf4f84c0c6510650b267208a877cca5f5"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3965-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/6d588f1c13fa2ead075ccc1b-da74b423f655d772.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 267974,
+      "sha256": "da74b423f655d772fa143d035a0f9070c90bc8d2170ef5fc9403a2698a54d39b"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3967-scaled.jpg": {
+      "path": "/media-delivery/photos-hd/b5d4b5cf4e61816fc24ca371-6d927b6bb73bd13c.jpg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 319741,
+      "sha256": "6d927b6bb73bd13c5eba28f672428aec86a461d80659eaf5e820bd831cb38579"
+    },
+    "https://nyotasprings.com/wp-content/uploads/nyota-gallery/set-10/IMG_3972.jpg": {
+      "path": "/media-delivery/photos-hd/a53740559f969f777f81be14-4d3ebf82fb08acef.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 373231,
+      "sha256": "4d3ebf82fb08acef11f4cf1d6c61019868b848d3e95bf15398187c1ae9d9be38"
+    }
+  }
+}

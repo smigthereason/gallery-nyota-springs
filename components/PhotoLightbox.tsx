@@ -16,6 +16,8 @@ export default function PhotoLightbox({
   onChange,
 }: Props) {
   if (active === null || !photos[active]) return null;
+  const photo = photos[active];
+  const prepared = gridPhoto(photo.src, photo.width, photo.height);
   return (
     <div
       role="dialog"
@@ -50,16 +52,15 @@ export default function PhotoLightbox({
         onClick={(e) => e.stopPropagation()}
         className="absolute inset-x-3 bottom-16 top-16 sm:inset-x-24 sm:top-24"
       >
-        {gridPhoto(photos[active].src) && (
+        {prepared && (
           <div aria-hidden="true" className="absolute inset-0 bg-contain bg-center bg-no-repeat"
-            style={{ backgroundImage: `url("${gridPhoto(photos[active].src)}")` }} />
+            style={{ backgroundImage: `url("${prepared}")` }} />
         )}
         <MediaImage
           src={photos[active].src}
           alt={photos[active].title}
           fill
           sizes="100vw"
-          quality={85}
           loading="eager"
           showLoading
           fetchPriority="high"

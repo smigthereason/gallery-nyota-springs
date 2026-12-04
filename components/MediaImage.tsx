@@ -3,8 +3,8 @@
 import Image, { type ImageProps } from "next/image";
 import { useState } from "react";
 
-// Serve prepared grid thumbnails directly; use the original WordPress file
-// if a thumbnail is missing. Do not block on the runtime image optimizer.
+// Serve prepared native-resolution copies directly; use the original WordPress
+// file if a copy is missing. Do not block on the runtime image optimizer.
 type MediaImageProps = Omit<ImageProps, "src"> & { src: string; previewSrc?: string; showLoading?: boolean };
 
 export default function MediaImage({ src, ...props }: MediaImageProps) {

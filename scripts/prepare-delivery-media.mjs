@@ -1,6 +1,5 @@
 // Run on a trusted workstation, never inside a Vercel build. Read-only against WordPress.
-import { readFile, writeFile, mkdir, copyFile, rename, stat, rm } from 'node:fs/promises';
-import { createHash } from 'node:crypto';
+import { readFile, writeFile, mkdir, rename, stat, rm } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import { homedir } from 'node:os';
 import { setTimeout as delay } from 'node:timers/promises';
@@ -23,8 +22,6 @@ const base = source.match(/const mediaBase\s*=\s*"([^"]+)"/)?.[1];
 const films = [...source.matchAll(/id:\s*"([^"]+)"[\s\S]*?src:\s*`\$\{mediaBase\}\/([^`]+)`/g)].map(m => ({id: m[1], src: `${base}/${m[2]}`}));
 const photos = await readJson(path.join(root, 'data/approved-photos.json'));
 const manifest = await readJson(manifestPath);
-const hash = src => createHash('sha256').update(src).digest('hex').slice(0, 24);
-const photoPath = photo => `/media-delivery/photos/${hash(photo.src)}.jpg`;
 const videoPath = film => `/media-delivery/videos/${film.id}-preview-v1.mp4`;
 const disk = publicPath => path.join(root, 'public', publicPath.slice(1));
 function run(command, parameters, capture = false) {
@@ -103,23 +100,9 @@ if (publishBase) {
   if (u.origin !== 'https://nyotasprings.com' || u.username || u.password || u.search || u.hash || !u.pathname.startsWith('/wp-content/uploads/')) throw new Error('WordPress base must be an HTTPS uploads directory on nyotasprings.com');
 }
 if (!videosOnly && !publishBase) {
-  let total = 0;
-  for (const photo of photos) {
-    const dest = disk(photoPath(photo));
-    if (!verify) {
-      const thumbnail = path.join(root, 'curation-review/second-pass/cache', `thumb-${hash(photo.src)}.jpg`);
-      if (!(await exists(thumbnail))) throw new Error(`Approved curation thumbnail missing: ${thumbnail}. Restore the curation cache from the original project archive.`);
-      await mkdir(path.dirname(dest), {recursive:true});
-      await copyFile(thumbnail, dest);
-      manifest.photos[photo.src] = photoPath(photo);
-    }
-    if (manifest.photos[photo.src] !== photoPath(photo)) throw new Error(`Missing photo manifest entry: ${photo.src}`);
-    const bytes = await readFile(dest);
-    if (bytes.length < 4 || bytes[0] !== 0xff || bytes[1] !== 0xd8 || bytes[bytes.length-2] !== 0xff || bytes[bytes.length-1] !== 0xd9) throw new Error(`Invalid JPEG: ${dest}`);
-    total += bytes.length;
-  }
-  if (!verify) await saveManifest();
-  console.log(`Photos: ${photos.length}/${photos.length}, ${(total/1e6).toFixed(2)} MB`);
+  const photoArgs = [path.join(root, 'scripts/prepare-hd-photos.mjs')];
+  if (verify) photoArgs.push('--verify');
+  run(process.execPath, photoArgs);
 }
 if (!photosOnly) {
   let total = 0;

@@ -2,7 +2,7 @@
 import { useEffect, useRef } from "react";
 import MediaImage from "@/components/MediaImage";
 import { gridPhoto } from "@/lib/delivery-media";
-import { GRID_SIZES, GRID_QUALITY } from "@/lib/media-policy";
+import { GRID_SIZES } from "@/lib/media-policy";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { categories } from "@/lib/collections";
 import type { Photo } from "@/lib/photos";
@@ -58,11 +58,10 @@ export default function CollectionSection({
             >
               <MediaImage
                 src={photo.src}
-                previewSrc={gridPhoto(photo.src)}
+                previewSrc={gridPhoto(photo.src, photo.width, photo.height)}
                 alt={`${photo.title}, ${photo.filename}`}
                 fill
                 sizes={GRID_SIZES}
-                quality={GRID_QUALITY}
                 loading="lazy"
                 showLoading
                 className="object-cover transition-transform duration-700 group-hover:scale-[1.045]"

@@ -110,3 +110,39 @@ test('spring feedback honors reduced motion and does not animate every gallery p
   assert.match(gallery, /prefers-reduced-motion: no-preference/);
   assert.doesNotMatch(gallery, /["']\.photo-card["']/);
 });
+
+// Exercise the actual selection policy with both missing and prepared manifests.
+const deliverySource = readFileSync(new URL('../lib/delivery-media.ts', import.meta.url), 'utf8');
+async function deliveryPolicy(hdPhotos) {
+  const source = deliverySource
+    .replace('import manifest from "@/data/delivery-media.json";', 'const manifest = {photos: {"original": "/media-delivery/photos/thumb.jpg"}, videos: {"film": "/preview.mp4"}};')
+    .replace('import hdManifest from "@/data/photo-delivery-hd.json";', `const hdManifest = ${JSON.stringify({ photos: hdPhotos })};`);
+  const js = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2020 } }).outputText;
+  return import(`data:text/javascript;base64,${Buffer.from(js).toString('base64')}`);
+}
+test('gallery ignores legacy thumbnails and retains optimized video mappings', async () => {
+  const { gridPhoto, filmPreview } = await deliveryPolicy({});
+  assert.equal(gridPhoto('original', 1920, 1280), undefined);
+  assert.equal(filmPreview('film'), '/preview.mp4');
+  assert.equal(filmPreview('other'), 'other');
+});
+test('gallery only accepts native-dimension, versioned prepared photo paths', async () => {
+  const path = '/media-delivery/photos-hd/0123456789abcdef01234567-0123456789abcdef.webp';
+  const { gridPhoto } = await deliveryPolicy({ original: { path, width: 1920, height: 1280 }, small: { path, width: 480, height: 320 }, old: { path: '/media-delivery/photos/thumb.jpg', width: 1920, height: 1280 } });
+  assert.equal(gridPhoto('original', 1920, 1280), path);
+  assert.equal(gridPhoto('small', 1920, 1280), undefined);
+  assert.equal(gridPhoto('old', 1920, 1280), undefined);
+  assert.equal(gridPhoto('original', 1707, 2560), undefined);
+});
+test('full photographs remain lazy, original fallback remains direct, speculative loading stays bounded', () => {
+  const collection = readFileSync(new URL('../components/CollectionSection.tsx', import.meta.url), 'utf8');
+  const image = readFileSync(new URL('../components/MediaImage.tsx', import.meta.url), 'utf8');
+  const warmup = readFileSync(new URL('../components/MediaWarmup.tsx', import.meta.url), 'utf8');
+  const lightbox = readFileSync(new URL('../components/PhotoLightbox.tsx', import.meta.url), 'utf8');
+  assert.match(collection, /gridPhoto\(photo.src, photo.width, photo.height\)/);
+  assert.match(collection, /loading="lazy"/);
+  assert.match(image, /src=\{attempt === 0 && previewSrc \? previewSrc : src\} unoptimized/);
+  assert.match(warmup, /photos.slice\(0, 6\)/);
+  assert.match(warmup, /pending.size < 2/);
+  assert.match(lightbox, /src=\{photos\[active\].src\}/);
+});
