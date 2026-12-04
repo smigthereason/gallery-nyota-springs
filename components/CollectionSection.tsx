@@ -1,5 +1,6 @@
 "use client";
-import Image from "next/image";
+import MediaImage from "@/components/MediaImage";
+import { GRID_SIZES, GRID_QUALITY } from "@/lib/media-policy";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { categories } from "@/lib/collections";
 import type { Photo } from "@/lib/photos";
@@ -24,15 +25,15 @@ export default function CollectionSection({
   return (
     <section
       id="collection"
-      className="scroll-mt-20 bg-[#f5f2e9] px-5 pt-20 pb-24 sm:px-8 lg:px-12 lg:pt-28 xl:px-20"
+      className="scroll-mt-[76px] bg-[#f5f2e9] px-4 pt-12 pb-16 min-[380px]:px-5 sm:scroll-mt-20 sm:pt-20 sm:pb-24 sm:px-8 lg:px-12 lg:pt-28 xl:px-20"
     >
-      <div className="reveal-section mx-auto flex max-w-[1450px] flex-wrap items-end justify-between gap-6 pb-8">
+      <div className="reveal-section mx-auto flex max-w-[1450px] flex-wrap items-end justify-between gap-4 pb-7 sm:gap-6 sm:pb-8">
         <div>
           <p className="mb-4 text-[11px] tracking-[.25em] text-[#786f60] uppercase">
             Stories in still frames
           </p>
 
-          <h2 className="font-serif text-[clamp(2.6rem,5.5vw,5.5rem)] leading-none text-[#20352c]">
+          <h2 className="font-serif text-[clamp(2.15rem,9vw,3.5rem)] sm:text-[clamp(2.6rem,5.5vw,5.5rem)] leading-none text-[#20352c]">
             Explore the <em>collection.</em>
           </h2>
         </div>
@@ -41,13 +42,13 @@ export default function CollectionSection({
           {filtered.length.toString().padStart(2, "0")} PHOTOGRAPHS
         </span>
       </div>
-        <div className="mx-auto mb-10 flex max-w-[1450px] flex-wrap gap-2">
+        <div className="-mx-4 mb-8 flex max-w-[1450px] gap-2 overflow-x-auto overscroll-x-contain px-4 pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden min-[380px]:-mx-5 min-[380px]:px-5 sm:mx-auto sm:mb-10 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
           {[{ id: "all", title: "All moments" }, ...categories].map((c) => (
             <button
               key={c.id}
               onClick={() => onSelect(c.id)}
               aria-pressed={selected === c.id}
-              className={`rounded-full border px-4 py-2.5 text-xs transition sm:px-5 ${selected === c.id ? "border-[#20352c] bg-[#20352c] text-white" : "border-[#c9c4b6] text-[#3c473c] hover:bg-[#e9e5db]"}`}
+              className={`shrink-0 whitespace-nowrap rounded-full border px-4 py-2.5 text-xs transition sm:px-5 ${selected === c.id ? "border-[#20352c] bg-[#20352c] text-white" : "border-[#c9c4b6] text-[#3c473c] hover:bg-[#e9e5db]"}`}
             >
               {c.title}
             </button>
@@ -66,26 +67,27 @@ export default function CollectionSection({
         )}
         <div
           key={selected}
-          className="mx-auto max-w-[1450px] columns-1 gap-4 sm:columns-2 lg:columns-3 xl:columns-4"
+          className="mx-auto max-w-[1450px] columns-1 gap-3 min-[520px]:columns-2 sm:gap-4 lg:columns-3 xl:columns-4"
         >
           {visible.map((photo, i) => (
             <button
               key={photo.id}
               onClick={() => onOpen(i)}
               aria-label={`View ${photo.title}, photograph ${i + 1}`}
-              className="photo-card group mb-4 block w-full break-inside-avoid overflow-hidden text-left"
+              className="photo-card group mb-3 block w-full sm:mb-4 break-inside-avoid overflow-hidden text-left"
             >
               <span
                 className="relative block w-full overflow-hidden bg-[#dedbd0]"
                 style={{ aspectRatio: `${photo.width}/${photo.height}` }}
               >
-                <Image
+                <MediaImage
                   src={photo.src}
                   alt={`${photo.title}, ${photo.filename}`}
                   fill
-                  sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 25vw"
-                  quality={72}
-                  loading={i < 3 ? "eager" : "lazy"}
+                  sizes={GRID_SIZES}
+                  quality={GRID_QUALITY}
+                  loading="lazy"
+                  fetchPriority="low"
                   className="object-cover transition-transform duration-700 group-hover:scale-[1.045]"
                 />
               </span>

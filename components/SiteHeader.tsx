@@ -29,15 +29,16 @@ export default function SiteHeader() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${scrolled || open ? "bg-[#1c2d26]/95 shadow-lg backdrop-blur-lg" : "bg-transparent"}`}
     >
-      <div className="relative mx-auto flex h-[76px] w-full max-w-[1500px] items-center justify-between px-5 sm:px-8 lg:h-[88px] lg:px-12 xl:px-20">
+      <div className="relative mx-auto flex h-[64px] w-full max-w-[1500px] items-center justify-between gap-3 px-4 min-[380px]:h-[72px] sm:px-8 lg:h-[88px] lg:px-12 xl:px-20">
         <Link
           href="/"
           onClick={() => setOpen(false)}
           aria-label="Nyota Springs Gallery home"
-          className="relative z-10 block w-[140px] sm:w-[170px] lg:w-[190px] shrink-0"
+          className="relative z-10 block w-[112px] min-[380px]:w-[138px] sm:w-[170px] lg:w-[190px] shrink-0"
         >
           <Image
             src="/nyota-logo-cream.png"
+            unoptimized
             alt="Nyota Springs"
             width={220}
             height={60}
@@ -68,7 +69,7 @@ export default function SiteHeader() {
           Visit Nyota Springs <ArrowUpRight size={17} />
         </a>
         <button
-          className="ml-auto flex h-11 w-11 items-center justify-center rounded-full border border-white/40 text-white lg:hidden"
+          className="ml-auto flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/40 text-white lg:hidden"
           type="button"
           aria-label={open ? "Close navigation" : "Open navigation"}
           aria-controls="mobile-navigation"
@@ -82,7 +83,7 @@ export default function SiteHeader() {
         <nav
           id="mobile-navigation"
           aria-label="Mobile navigation"
-          className="flex flex-col gap-1 border-t border-white/15 bg-[#1c2d26] px-5 pb-7 pt-3 text-white lg:hidden"
+          className="flex max-h-[calc(100svh-64px)] flex-col gap-1 overflow-y-auto border-t border-white/15 bg-[#1c2d26] px-4 pb-7 pt-3 text-white min-[380px]:max-h-[calc(100svh-72px)] sm:px-8 lg:hidden"
         >
           {links.map((x) => (
             <a

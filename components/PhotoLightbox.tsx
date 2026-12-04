@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import MediaImage from "@/components/MediaImage";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import type { Photo } from "@/lib/photos";
 type Props = {
@@ -23,8 +23,8 @@ export default function PhotoLightbox({
       onClick={onClose}
       className="fixed inset-0 z-[100] bg-[#0d1711]/98 text-white"
     >
-      <div className="absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-3 px-5 py-6 sm:px-10">
-        <span className="text-xs tracking-wide">
+      <div className="absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-3 px-4 py-3 pt-[max(12px,env(safe-area-inset-top))] sm:px-10 sm:py-6">
+        <span className="min-w-0 truncate pr-2 text-[11px] tracking-wide sm:text-xs">
           {photos[active].title} · {active + 1} / {photos.length}
         </span>
         <button
@@ -41,20 +41,22 @@ export default function PhotoLightbox({
           onChange((active - 1 + photos.length) % photos.length);
         }}
         aria-label="Previous photograph"
-        className="absolute left-3 top-1/2 z-10 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-black/45 sm:left-8"
+        className="absolute left-2 top-1/2 z-10 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-black/45 sm:left-8"
       >
         <ArrowLeft />
       </button>
       <div
         onClick={(e) => e.stopPropagation()}
-        className="absolute inset-x-12 bottom-16 top-24 sm:inset-x-24"
+        className="absolute inset-x-3 bottom-16 top-16 sm:inset-x-24 sm:top-24"
       >
-        <Image
+        <MediaImage
           src={photos[active].src}
           alt={photos[active].title}
           fill
           sizes="100vw"
           quality={85}
+          loading="eager"
+          fetchPriority="high"
           className="object-contain"
         />
       </div>
@@ -64,7 +66,7 @@ export default function PhotoLightbox({
           onChange((active + 1) % photos.length);
         }}
         aria-label="Next photograph"
-        className="absolute right-3 top-1/2 z-10 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-black/45 sm:right-8"
+        className="absolute right-2 top-1/2 z-10 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-black/45 sm:right-8"
       >
         <ArrowRight />
       </button>

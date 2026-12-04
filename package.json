@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:media": "node --test scripts/media-policy.test.mjs",
+    "check:media": "node scripts/check-media.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

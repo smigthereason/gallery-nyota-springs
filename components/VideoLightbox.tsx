@@ -15,9 +15,9 @@ export default function VideoLightbox({
       role="dialog"
       aria-modal="true"
       aria-label="Video viewer"
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-[#0d1711]/98 px-4 py-24 text-white"
+      className="fixed inset-0 z-[100] flex h-[100dvh] w-screen flex-col overflow-hidden bg-[#0d1711] text-white"
     >
-      <div className="absolute inset-x-0 top-0 flex items-center justify-between px-5 py-5 sm:px-10">
+      <div className="relative z-10 flex w-full shrink-0 items-center justify-between px-4 py-3 pt-[max(12px,env(safe-area-inset-top))] sm:px-10 sm:py-5">
         <span className="text-xs tracking-widest uppercase">
           Nyota Springs films
         </span>
@@ -29,6 +29,7 @@ export default function VideoLightbox({
           <X />
         </button>
       </div>
+      <div className="flex min-h-0 w-full flex-1 items-center justify-center overflow-hidden px-2 pb-[max(12px,env(safe-area-inset-bottom))] sm:px-6">
       <video
         key={item.id}
         src={item.src}
@@ -36,8 +37,9 @@ export default function VideoLightbox({
         autoPlay
         playsInline
         preload="none"
-        className="max-h-full w-full max-w-6xl"
+        className="block max-h-full h-auto w-auto max-w-full max-w-6xl object-contain"
       />
+      </div>
     </div>
   );
 }

@@ -10,6 +10,7 @@ import FilmsSection from "@/components/FilmsSection";
 import SiteFooter from "@/components/SiteFooter";
 import PhotoLightbox from "@/components/PhotoLightbox";
 import VideoLightbox from "@/components/VideoLightbox";
+import MediaWarmup from "@/components/MediaWarmup";
 import type { Photo } from "@/lib/photos";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 export default function Gallery({ photos }: { photos: Photo[] }) {
@@ -25,8 +26,9 @@ export default function Gallery({ photos }: { photos: Photo[] }) {
         : photos.filter((p) => p.category === selected),
     [photos, selected],
   );
-  const visible = showAll ? filtered : filtered.slice(0, 48);
-  const cover = photos.find((p) => p.category === "main-area") || photos[0];
+  const visible = useMemo(() => showAll ? filtered : filtered.slice(0, 48), [filtered, showAll]);
+  const cover = photos.find((p) => p.category === "main-area" && p.width / p.height > 1.3)
+    || photos.find((p) => p.category === "main-area") || photos[0];
   useGSAP(
     () => {
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -107,6 +109,7 @@ export default function Gallery({ photos }: { photos: Photo[] }) {
     <main ref={root}>
       <SiteHeader />
       <HeroSection cover={cover} />
+      <MediaWarmup photos={visible} />
       <CollectionSection selected={selected} filtered={filtered} visible={visible} showAll={showAll} onSelect={changeCategory} onShowAll={() => setShowAll(true)} onOpen={setActive} />
       <FilmsSection onOpen={setVideo} />
       <SiteFooter />
